@@ -1,85 +1,64 @@
-# Daily feed digest · generated 2026-11-28 17:49 UTC
+# Daily feed digest · generated 2026-11-29 16:22 UTC
 Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first seen in the last 24 hours, so not in yesterday's digest); unread items come first in each section. Open the link before relying on any detail.
 
-## City of Toronto
-- 2026-11-26 · City of Toronto news · City of Toronto reopens Park Lawn Road westbound Gardiner on-ramp two months early · https://www.toronto.ca/news/city-of-toronto-reopens-park-lawn-road-westbound-gardiner-on-ramp-two-months-early/
-- 2026-11-26 · City of Toronto news · Cavalcade of Lights returns this Saturday · https://www.toronto.ca/news/cavalcade-of-lights-returns-this-saturday/
-
-## Government
-- 2026-11-27 · CRTC · CRTC takes action to eliminate extra cellphone fees · https://www.canada.ca/en/radio-television-telecommunications/news/2026/11/crtc-takes-action-to-eliminate-extra-cellphone-fees.html
-
 ## News
-- 🆕 2026-11-28 · Global News Canada · Plamondon condemns Kinew for calling Bill 21 ‘legislative racism’ · https://globalnews.ca/news/12170107/plamondon-kinew-bill-21/
-- 🆕 2026-11-28 · Google News: lithium-ion fire Canada · E-Bike Fire Displaces Residents at Las Vegas Apartments - Hoodline · https://hoodline.com/2026/11/e-bike-blamed-for-late-night-fire-that-tore-through-east-las-vegas-apartments/
-- 🆕 2026-11-28 · Canadian Press via Newswire (Canada) · Media advisory - 2026 Higher Education Summit explores powering growth in Ontario · https://www.newswire.ca/news-releases/media-advisory-2026-higher-education-summit-explores-powering-growth-in-ontario-803860750.html
-- 🆕 2026-11-28 · Google News: lithium-ion fire Canada · News quiz Nov. 28 | Lost in the sauce - Nunatsiaq News · https://nunatsiaq.com/stories/article/news-quiz-nov-28-lost-in-the-sauce/
-- 🆕 2026-11-28 · Google News: Ontario fire marshal · Nine Northern Ontario fire departments to receive alarms and training grants - NetNewsLedger · https://www.netnewsledger.com/2026/11/28/nine-northern-ontario-fire-departments-to-receive-alarms-and-training-grants/
-- 🆕 2026-11-28 · Google News: lithium-ion fire Canada · Israel Fire and Rescue Authority wants e-scooters off Israel Railways trains - Railway Supply · https://www.railway.supply/israel-fire-and-rescue-authority-wants-e-scooters-off-israel-railways-trains/
-- 🆕 2026-11-28 · Google News: disaster insurance Canada · Why California Cities Are Buying Extra Flood Insurance Right Now - ИФЗ РАН · https://geosirius.ifz.ru/california-cities-buying-extra-flood-insurance-right
-- 🆕 2026-11-28 · Google News: urban search and rescue · Death toll hits 11 after 6-storey building collapses in Karachi | Daily Sabah - Daily Sabah · https://www.dailysabah.com/world/asia-pacific/death-toll-hits-11-after-6-storey-building-collapses-in-karachi/amp
-- 🆕 2026-11-28 · Global News Canada · Quebec Court of Appeal to rule Monday on oath to the King by legislators · https://globalnews.ca/news/12169803/quebec-court-appeal-oath-king/
-- 🆕 2026-11-28 · Google News: 9-1-1 Canada · Nine young Calgarians honoured at 9-1-1 Heroes Awards - CityNews Calgary · https://calgary.citynews.ca/video/2026/11/27/nine-young-calgarians-honoured-at-9-1-1-heroes-awards
+- 🆕 2026-11-29 · Global News Canada · Wainwright soldier’s parents say there’s no closure until they get more answers · https://globalnews.ca/news/12170590/wainwright-parents-want-answers-ongoing-investigation/
+- 🆕 2026-11-29 · Google News: urban search and rescue · Louisiana awarded prestigious national Emergency Management Program accreditation for disaster response - The Times of Houma/Thibodaux · https://houmatimes.com/news/louisiana-awarded-prestigious-national-emergency-management-program-accreditation-for-disaster-response/
+- 🆕 2026-11-29 · CBC Toronto · Police arrest 2nd suspect, 17, in connection to Etobicoke homicide · https://www.cbc.ca/news/canada/toronto/second-teen-suspect-arrested-etobicoke-9.7440969?cmp=rss
+- 🆕 2026-11-29 · Google News: lithium-ion fire Canada · Fire service's festive lithium-ion battery warning - Yahoo News Canada · https://ca.news.yahoo.com/fire-services-festive-lithium-ion-094833946.html
+- 🆕 2026-11-29 · Toronto Star GTA · Toronto's Thorncliffe Park fire burned for 18 days, and 40 units are still locked out a year on · https://www.thestar.com/news/insight/fea-fire-brown/article_955869a5-6e89-4cc8-a8c7-c270efa90bef.html
+- 🆕 2026-11-29 · Canadian Press via Newswire (Canada) · Where Are You, Strategist? · https://www.newswire.ca/news-releases/where-are-you-strategist--843106289.html
+- 🆕 2026-11-29 · CBC Canada · First Nation in Ontario turns to digital mapping to defend traditional territory in Ring of Fire mining area · https://www.cbc.ca/news/science/neskantaga-ring-of-fire-mapping-9.7439416?cmp=rss
+- 🆕 2026-11-29 · Google News: emergency management Canada · Cut Knife teen earns national award for storm siren project - 620 CKRM · https://www.620ckrm.com/2026/11/28/cut-knife-teen-earns-national-award-for-storm-siren-project/
+- 🆕 2026-11-28 · Google News: 9-1-1 Canada · 9-1-1: Nashville's Showrunner Produced An Overlooked Marvel Series About The X-Men - IMDb · https://www.imdb.com/fr-ca/news/ni66131551/?ref_=tt_nwr_2
+- 🆕 2026-11-28 · Global News Canada · CFB Wainwright soldier discharged following fire, 21 still in hospital: military · https://globalnews.ca/news/12170163/cfb-wainwright-soldier-discharged/
 
 ## Fire service
-- 🆕 2026-11-27 · Firehouse · East Coast Firefighters Tackle Blazes, Water Rescues and Get Stranded by Nor'easter Storm · https://www.firehouse.com/operations-training/video/55421710/east-coast-firefighters-tackle-blazes-water-rescues-and-get-stranded-by-noreaster-storm
-- 🆕 2026-11-27 · Firefighting in Canada · Thinking beyond mental health prevention · https://www.firefightingincanada.com/thinking-beyond-mental-health-prevention/
-- 2026-11-27 · Firefighting in Canada · On the ground at the Canadian Wildfire Conference · https://www.firefightingincanada.com/at-the-canadian-wildfire-conference/
-- 2026-11-27 · Canadian Firefighter magazine · Yukon Fire Marshal’s Office partners with local association to supply alarms for river-isolated communities · https://www.cdnfirefighter.com/yukon-fire-marshals-office-partners-with-local-association-to-supply-alarms-for-river-isolated-communities/
-- 2026-11-27 · Firehouse · Weymouth, MA, Firefighters Hurt When Pumper Rolls Responding to 3-Alarm Fire · https://www.firehouse.com/apparatus/type/pumper/video/55421699/weymouth-ma-firefighters-hurt-when-pumper-rolls-responding-to-3-alarm-fire
-- 2026-11-26 · Firefighting in Canada · Volunteer firefighters and tax time: Making sure the hours count · https://www.firefightingincanada.com/volunteer-firefighters-and-tax-time-making-sure-the-hours-count/
+- 2026-11-27 · Firehouse · East Coast Firefighters Tackle Blazes, Water Rescues and Get Stranded by Nor'easter Storm · https://www.firehouse.com/operations-training/video/55421710/east-coast-firefighters-tackle-blazes-water-rescues-and-get-stranded-by-noreaster-storm
+- 2026-11-27 · Firefighting in Canada · Thinking beyond mental health prevention · https://www.firefightingincanada.com/thinking-beyond-mental-health-prevention/
 
 ## Other fire departments
+- 🆕 2026-11-29 · Google News: big international fire services · Up Close: FDNY commissioner on spike in NYC fire deaths, plus AI holiday shopping tips - ABC7 New York · https://abc7ny.com/politics/up-close-fdny-commissioner-on-spike-in-nyc-fire-deaths/20081203/
+- 🆕 2026-11-29 · Google News: Canadian fire departments · Five Rockaway Borough police officers promoted at council meeting, fire chief honored - New Jersey Hills Media Group · https://www.newjerseyhills.com/the_citizen/police/five-rockaway-borough-police-officers-promoted-at-council-meeting-fire-chief-honored/article_5f834725-9b90-4021-9de4-7826941babab.html
+- 🆕 2026-11-29 · Google News: big international fire services · Fire brigade warns of heater risks as 19 injured - BBC · https://www.bbc.co.uk/news/articles/cj20q9y09q1qo
+- 🆕 2026-11-29 · Google News: big international fire services · Los Angeles Fire Department goes into earthquake mode - ABC7 Los Angeles · https://abc7.com/videoClip/20096260/
 - 🆕 2026-11-28 · Fire Engineering · Three Displaced, Two Firefighters Hurt in NV House Fire · https://www.fireengineering.com/firefighting/three-displaced-two-firefighters-hurt-in-nv-house-fire/
 - 🆕 2026-11-28 · Fire Engineering · Multiple South Los Angeles (CA) Vehicle Fires Break Out Friday Morning. Arson Investigation Underway · https://www.fireengineering.com/firefighting/multiple-south-los-angeles-ca-vehicle-fires-break-out-friday-morning-arson-investigation-underway/
-- 🆕 2026-11-28 · Google News: big international fire services · FDNY Rescues Girl, Man From Harlem River - Wisevoter · https://wisevoter.com/world/us/ny/new-york-city/2026/11/28/fdny-rescues-girl-man-harlem-river
-- 🆕 2026-11-27 · Fire Engineering · Building Muscle Memory: Firefighter Training for High-Stress Operations · https://www.fireengineering.com/firefighter-training/building-muscle-memory-firefighter-training-for-high-stress-operations/
-- 🆕 2026-11-27 · Google News: big international fire services · MTA bus crashes into barrier in Queens: FDNY - PIX11 · https://pix11.com/news/local-news/mta-bus-crashes-into-barrier-in-queens-fdny/
-- 🆕 2026-11-27 · Google News: big international fire services · MTA bus crashes into barrier in Queens: FDNY - Yahoo · https://www.yahoo.com/news/articles/mta-bus-crashes-barrier-queens-210517518.html
-- 🆕 2026-11-27 · Google News: Canadian fire departments · Collingwood fire services plan coming to council Monday after 2.5-year pause - CollingwoodToday.ca · https://www.collingwoodtoday.ca/local-news/collingwood-fire-services-plan-coming-to-council-monday-after-25-year-pause-13066524
+- 2026-11-27 · Fire Engineering · Building Muscle Memory: Firefighter Training for High-Stress Operations · https://www.fireengineering.com/firefighter-training/building-muscle-memory-firefighter-training-for-high-stress-operations/
+- 2026-11-27 · Google News: Canadian fire departments · Collingwood fire services plan coming to council Monday after 2.5-year pause - CollingwoodToday.ca · https://www.collingwoodtoday.ca/local-news/collingwood-fire-services-plan-coming-to-council-monday-after-25-year-pause-13066524
 
 ## Labour, public policy and finance
-- 🆕 2026-11-28 · Google News: Ontario municipal finance · SURVEY: Majority of Canadian grandparents prefer giving money now to leaving an inheritance - Western Standard · https://www.westernstandard.news/news/survey-majority-of-canadian-grandparents-prefer-giving-money-now-to-leaving-an-inheritance/79001
-- 🆕 2026-11-28 · Google News: Ontario municipal finance · 3 New CRA Benefit Payments Coming In December 2026 - INC News · https://immigrationnewscanada.ca/new-cra-benefit-payments-december-2026/
-- 🆕 2026-11-28 · Google News: Canadian public policy and fiscal · Will foreign buyers snap up Canada’s empty condos? Ask Australia - Yahoo News Canada · https://ca.news.yahoo.com/foreign-buyers-snap-canada-empty-150000667.html
-- 🆕 2026-11-28 · Google News: Ontario municipal finance · MPs urge Ottawa to set aside infrastructure funding for theatres and the arts - Western Standard · https://www.westernstandard.news/news/mps-urge-ottawa-to-set-aside-infrastructure-funding-for-theatres-and-the-arts/78970
+- 🆕 2026-11-29 · Google News: firefighter and paramedic bargaining · Who is Loveland's new fire chief? Paul Claflin will prioritize the budget, trust, and firefighters - Reporter-Herald · https://www.reporterherald.com/2026/11/29/budget-loveland-fire-cheif-paul-claflin-goals/
+- 🆕 2026-11-28 · Google News: Canadian public policy and fiscal · Canada is missing the real Indo-Pacific energy boom - Frontier Centre For Public Policy · https://frontiercentre.org/2026/11/28/canada-is-missing-the-real-indo-pacific-energy-boom/
 - 🆕 2026-11-28 · Google News: Canadian public policy and fiscal · Alberta Q2 Fiscal Update: AGLC Gaming Forecast $1.569B - RG.org · https://rg.org/en-ca/news/gambling-industry/alberta-q2-fiscal-update-aglc-gaming-lottery-net-income-forecast
 - 🆕 2026-11-28 · Google News: firefighter and paramedic bargaining · Potential Niagara EMS strike: What would it mean for NOTL? - Niagara Now · https://niagaranow.com/news.phtml/potential-niagara-ems-strike-what-would-it-mean-for-notl/
-- 🆕 2026-11-27 · Google News: Toronto budget and finance · Prince Albert city council approves police budget increase, citing concerns with public safety - CTV News · https://www.ctvnews.ca/saskatoon/article/prince-albert-city-council-approves-police-budget-increase-citing-concerns-with-public-safety/
-- 🆕 2026-11-27 · Google News: firefighter and paramedic bargaining · Niagara's paramedics set to go on strike Tuesday morning if last-ditch talks fail - CBC · https://www.cbc.ca/lite/story/9.7439577
-- 🆕 2026-11-27 · Google News: Ontario public-sector labour · Sistering Workers Enter Sixth Month on Strike - The Grind Magazine · https://www.thegrindmag.ca/sistering-workers-enter-sixth-month-on-strike/
-- 🆕 2026-11-27 · Google News: Canadian public policy and fiscal · Parliament Passes 2026 Federal Budget - Wisevoter · https://wisevoter.com/world/ca/2026/11/27/canada-2026-federal-budget-passes-house-commons
+- 🆕 2026-11-27 · Google News: Canadian public policy and fiscal · Feds develop first-ever Forest Strategy Sector and make historic investment - Sault Star · https://www.saultstar.com/news/feds-develop-first-ever-forest-strategy-sector-and-make-historic-investment/
+- 2026-11-28 · Google News: Ontario municipal finance · SURVEY: Majority of Canadian grandparents prefer giving money now to leaving an inheritance - Western Standard · https://www.westernstandard.news/news/survey-majority-of-canadian-grandparents-prefer-giving-money-now-to-leaving-an-inheritance/79001
+- 2026-11-28 · Google News: Ontario municipal finance · 3 New CRA Benefit Payments Coming In December 2026 - INC News · https://immigrationnewscanada.ca/new-cra-benefit-payments-december-2026/
+- 2026-11-28 · Google News: Ontario municipal finance · MPs urge Ottawa to set aside infrastructure funding for theatres and the arts - Western Standard · https://www.westernstandard.news/news/mps-urge-ottawa-to-set-aside-infrastructure-funding-for-theatres-and-the-arts/78970
+- 2026-11-27 · Google News: Toronto budget and finance · Prince Albert city council approves police budget increase, citing concerns with public safety - CTV News · https://www.ctvnews.ca/saskatoon/article/prince-albert-city-council-approves-police-budget-increase-citing-concerns-with-public-safety/
+- 2026-11-27 · Google News: firefighter and paramedic bargaining · Niagara's paramedics set to go on strike Tuesday morning if last-ditch talks fail - CBC · https://www.cbc.ca/lite/story/9.7439577
 
 ## Insurance and finance
-- 🆕 2026-11-27 · Canadian Underwriter (via Google News) · What should an e-scooter insurance policy cover? - Canadian Underwriter · https://canadianunderwriter.ca/news/claims/what-should-an-e-scooter-insurance-policy-cover/
-- 🆕 2026-11-27 · Canadian Underwriter (via Google News) · IBAO Welcomes Ontario’s E-Bike Reforms as Brokers Prepare Clients for New Insurance Requirements - Canadian Underwriter · https://canadianunderwriter.ca/partner-content/announcements/inspress/ibao-welcomes-ontarios-e-bike-reforms-as-brokers-prepareclients-for-new-insurance-requirements/
-- 2026-11-27 · Artemis (cat bonds) · ILS funds upward trajectory continues in 2026, average October return hits 1.07%: ILS Advisers · https://www.artemis.bm/news/ils-funds-upward-trajectory-continues-in-2026-average-october-return-hits-1-07-ils-advisers/?utm_source=rss&utm_medium=rss&utm_campaign=ils-funds-upward-trajectory-continues-in-2026-average-october-return-hits-1-07-ils-advisers
-- 2026-11-27 · Canadian Underwriter (via Google News) · IBAO Welcomes Ontario’s E-Bike Reforms as Brokers PrepareClients for New Insurance Requirements - Canadian Underwriter · https://canadianunderwriter.ca/partner-content/announcements/inspress/ibao-welcomes-ontarios-e-bike-reforms-as-brokers-prepareclients-for-new-insurance-requirements/
-- 2026-11-27 · Artemis (cat bonds) · Cat bonds hold rate advantage, as principal loss remains primary risk for investors: King Ridge · https://www.artemis.bm/news/cat-bonds-hold-rate-advantage-as-principal-loss-remains-primary-risk-for-investors-king-ridge/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bonds-hold-rate-advantage-as-principal-loss-remains-primary-risk-for-investors-king-ridge
-- 2026-11-27 · Artemis (cat bonds) · Boards approve SCOR and Japan Post Insurance’s reinsurance vehicle partnership · https://www.artemis.bm/news/boards-approve-scor-and-japan-post-insurances-reinsurance-vehicle-partnership/?utm_source=rss&utm_medium=rss&utm_campaign=boards-approve-scor-and-japan-post-insurances-reinsurance-vehicle-partnership
+- 2026-11-27 · Canadian Underwriter (via Google News) · What should an e-scooter insurance policy cover? - Canadian Underwriter · https://canadianunderwriter.ca/news/claims/what-should-an-e-scooter-insurance-policy-cover/
 
 ## Policy, technology and communications
-- 🆕 2026-11-28 · Google News: NG9-1-1 and situational awareness · Aschenbrenner’s Situational Awareness records 65% net loss in Q3 - Seeking Alpha · https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3
-- 🆕 2026-11-28 · Google News: public safety communications · Lockheed Martin says it will supply Peru with an Indago 4 drone for El Niño flood surveys and emergency communications - Defence Industry Europe · https://defence-industry.eu/lockheed-martin-says-it-will-supply-peru-with-an-indago-4-drone-for-el-nino-flood-surveys-and-emergency-communications/
-- 🆕 2026-11-28 · Google News: drones and RPAS in public safety · Nine killed in Ukraine as Russia downs near-record drone wave - 650 CKOM · https://www.ckom.com/2026/11/28/nine-killed-in-ukraine-as-russia-downs-near-record-drone-wave/
-- 🆕 2026-11-28 · Google News: emergency tech and AI · At least 9 reported killed across Ukraine as Russia downs near-record number of drones - WRAL · https://www.wral.com/news/ap/7b900-at-least-9-reported-killed-across-ukraine-as-russia-downs-near-record-number-of-drones/
-- 🆕 2026-11-28 · Google News: NG9-1-1 and situational awareness · Situational Awareness Puts Robot Labor Cost at $22 an Hour - www.tokenpost.com · https://www.tokenpost.com/news/technology/64233
-- 🆕 2026-11-28 · Google News: drones and RPAS in public safety · At least 9 reported killed across Ukraine as Russia downs near-record number of drones - Newsday · https://www.newsday.com/news/nation/russia-ukraine-war-drones-kyiv-moscow-strike-attack-m85705
-- 🆕 2026-11-28 · Google News: emergency tech and AI · At least 9 reported killed across Ukraine as Russia downs near-record number of drones - KRON4 · https://www.kron4.com/news/world/ap-international/ap-at-least-9-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/
-- 🆕 2026-11-28 · Google News: emergency dispatch operations · Tulsa police arrest 18-year-old accused of groping woman at grocery store - cedarnews.net · https://cedarnews.net/newstasks/1208114/tulsa-arrest-18-year-old-police-accused/
-- 🆕 2026-11-28 · Google News: drones and RPAS in public safety · Drone flight ban extended across Punjab for 30 days - NewzTodays · https://newztodays.com/punjab-extends-ban-on-outdoor-drone-flights-for-30-days/
-- 🆕 2026-11-28 · Google News: emergency dispatch operations · Richmond 911 dispatcher helps deliver baby girl over the phone - KHOU · https://www.khou.com/article/news/local/911-dispatcher-helps-deliver-baby/285-effc05a7-e0f9-4aad-9812-f2670cd4bf33
+- 🆕 2026-11-29 · Google News: community risk assessment · Free Home Evaluations Help Glendale Residents Prepare for Wildfire Season - cedarnews.net · https://cedarnews.net/newstasks/1212440/wildfire-free-home-evaluations-help-glendale-residents/
+- 🆕 2026-11-29 · Google News: community risk assessment · Free Home Evaluations Help Glendale Residents Prepare for Wildfire Season - Outlook Newspapers · https://outlooknewspapers.com/glendalenewspress/news/free-home-evaluations-help-glendale-residents-prepare-for-wildfire-season/article_76831893-eda1-4b5b-a06c-a720e2ed0dad.html
+- 🆕 2026-11-29 · Google News: drones and RPAS in public safety · Paterson P-TECH Students Earn FAA Drone Safety Certificates, Explore Aviation Careers - TAPinto · https://www.tapinto.net/towns/paterson/articles/paterson-p-tech-students-earn-faa-drone-safety-certificates-explore-aviation-careers
+- 🆕 2026-11-29 · Google News: NG9-1-1 and situational awareness · Situational Awareness On Top - CCTV footage captures the moment a man narrowly escaped phone-snatching thugs - Simu Karibu Iende (VIDEO) - DAILY POST · https://www.kenyan-post.com/2026/11/situational-awareness-on-top-cctv.html
+- 🆕 2026-11-29 · Google News: drones and RPAS in public safety · 5 Things To Know In Bethel: Selectmen On EMS Deal And Police Drone, Holiday Drives, UFO Exhibit And More - Patch · https://patch.com/connecticut/bethel/5-things-know-bethel-selectmen-ems-deal-police-drone-holiday-drives-ufo-exhibit
+- 🆕 2026-11-29 · Google News: public alerting · Malaysia sets 29 Nov emergency alert test after 19 Nov mix-up - Citizens Journal · https://cj.my/161929/fahmi-sets-29-nov-emergency-alert-test-after-19-nov-mix-up/
+- 🆕 2026-11-29 · Google News: emergency tech and AI · Boy's photo of python emerging from toilet triggers 48-hour emergency response - The Cool Down · https://www.thecooldown.com/green-tech/italy-firefighters-ai-python-toilet-hoax/
+- 🆕 2026-11-29 · Google News: drones and RPAS in public safety · Pendleton UAS Range Develops New Urban Drone Testing Facility - Dronelife · https://dronelife.com/2026/11/29/pendleton-urban-drone-testing-facility/
+- 🆕 2026-11-29 · DroneLife (public-safety items) · Pendleton UAS Range Develops New Urban Drone Testing Facility · https://dronelife.com/2026/11/29/pendleton-urban-drone-testing-facility/
+- 🆕 2026-11-29 · DroneLife (public-safety items) · Beyond RF Detection: Protecting the Las Vegas Grand Prix from Drone Threats · https://dronelife.com/2026/11/29/las-vegas-grand-prix-drone-security/
 
 ## Agencies and research centres
-- 🆕 2026-11-28 · GDACS orange and red alerts · Green earthquake (Magnitude 5.5M, Depth:10km) in Off E. Coast Of N. Island, N.Z. 28/11/2026 17:10 UTC, [unknown]. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579796
-- 🆕 2026-11-28 · GDACS orange and red alerts · Green earthquake (Magnitude 6.7M, Depth:188.422km) in Russia 28/11/2026 13:15 UTC, 60 thousand in MMI IV. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579763
-- 🆕 2026-11-28 · GDACS orange and red alerts · Green earthquake (Magnitude 6.7M, Depth:191km) in Russia 28/11/2026 13:15 UTC, 250 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579763
-- 🆕 2026-11-28 · Canadian Red Cross (via Google News) · Virtual Training Producer - Red Cross · https://www.redcross.ca/in-your-community/manitoba/apply-now/roles/VIRTUAL-TRAINING-PRODUCER
-- 🆕 2026-11-28 · Canadian Red Cross (via Google News) · CN - Red Cross · https://myrc.redcross.ca/en/6d7f6451-b5ac-e911-a983-000d3af49211/
-- 🆕 2026-11-27 · Canadian Red Cross (via Google News) · Nanaimo woman saves life of unresponsive neighbour with CPR skills - Red Cross · https://www.redcross.ca/blog/2026/11/cpr-rescuer-award-unresponsive-neighbour-nanaimo
-- 🆕 2026-11-27 · PreventionWeb · From evidence to action: Exploring the Global Infrastructure Resilience Report 2025 · https://www.preventionweb.net/event/evidence-action-exploring-global-infrastructure-resilience-report-2025
-- 🆕 2026-11-27 · PreventionWeb · Bangladesh disaster management reference handbook 2026 · https://www.preventionweb.net/publication/documents-and-publications/bangladesh-disaster-management-reference-handbook-2026
-- 🆕 2026-11-27 · PreventionWeb · Disaster risk management - Theory, concepts and methods · https://www.preventionweb.net/publication/documents-and-publications/disaster-risk-management-theory-concepts-and-methods
-- 2026-11-27 · Copernicus Emergency Management (via Google News) · What Most People Get Wrong About Ecuador Floods In 2026 - ИФЗ РАН · https://geosirius.ifz.ru/people-get-wrong-ecuador-floods-2026
-
-## Blogs and newsletters
-- 2026-11-27 · Recovery Diva (Claire Rubin) · Thanksgiving Day Storms in the Eastern U.S. · https://recoverydiva.com/2026/11/27/thanksgiving-day-storms-in-the-eastern-u-s/
+- 🆕 2026-11-29 · GDACS orange and red alerts · Green earthquake (Magnitude 4.5M, Depth:168.059km) in Indonesia 29/11/2026 15:19 UTC, 700 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579960
+- 🆕 2026-11-29 · GDACS orange and red alerts · Green earthquake (Magnitude 4.6M, Depth:74.947km) in Papua New Guinea 29/11/2026 08:38 UTC, 490 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579923
+- 🆕 2026-11-29 · GDACS orange and red alerts · Green earthquake (Magnitude 5.3M, Depth:10km) in Central Mid-Atlantic Ridge 29/11/2026 07:34 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579916
+- 🆕 2026-11-28 · UL FSRI (via Google News) · Northrop Fire Department - NERIS · https://neris.fsri.org/departments/FD27091625/stations
+- 2026-11-28 · Canadian Red Cross (via Google News) · Virtual Training Producer - Red Cross · https://www.redcross.ca/in-your-community/manitoba/apply-now/roles/VIRTUAL-TRAINING-PRODUCER
+- 2026-11-28 · Canadian Red Cross (via Google News) · CN - Red Cross · https://myrc.redcross.ca/en/6d7f6451-b5ac-e911-a983-000d3af49211/
+- 2026-11-27 · Canadian Red Cross (via Google News) · Nanaimo woman saves life of unresponsive neighbour with CPR skills - Red Cross · https://www.redcross.ca/blog/2026/11/cpr-rescuer-award-unresponsive-neighbour-nanaimo

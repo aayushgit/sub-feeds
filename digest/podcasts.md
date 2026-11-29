@@ -1,6 +1,7 @@
-# Podcast episodes · generated 2026-11-28 17:49 UTC
+# Podcast episodes · generated 2026-11-29 16:22 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
+- 2026-11-29 · The Climate Question (BBC) · 26 min · How do the oceans shape our world? · http://www.bbc.co.uk/programmes/w3ct99jj — What do you think of when you think about our oceans? Maybe you see a picture of our planet with a big patch of blue? Ma
 - 2026-11-28 · Power & Politics (CBC) · 22 min · Weekly Wrap: Supreme Court upholds Quebec's Bill 21 · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_CBCPOWERANDPOLITICS_P/media/cbcpowerandpolitics/cbcpowerandpolitics-IKRWa0tp-20261128.mp3 — The Supreme Court of Canada has largely upheld Quebec’s secularism law, Bill 21, in a landmark constitutional decision. 
 - 2026-11-27 · Power & Politics (CBC) · 14 min · Reporter Roundtable: Can the feds get Canadians on board with Alto? · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_CBCPOWERANDPOLITICS_P/media/cbcpowerandpolitics/cbcpowerandpolitics-nh4Hayh9-20261127.mp3 — The federal government faces major backlash for its proposed legislation that would give it sweeping land-seizure powers
 - 2026-11-27 · Front Burner (CBC) · 29 min · Can the global climate fight get back on track? · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_FRONTBURNER_P/media/frontburner/frontburner-6EDafLM9-20261127.mp3 — This year’s UN climate summit in Antalya, Turkey has been widely panned as the “worst COP ever.” Talks fell apart after 

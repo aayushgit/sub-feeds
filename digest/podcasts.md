@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-02 04:40 UTC
+# Podcast episodes · generated 2026-12-02 07:17 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-01 · Power & Politics (CBC) · 41 min · Canada under (cyber)attack? · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_CBCPOWERANDPOLITICS_P/media/cbcpowerandpolitics/cbcpowerandpolitics-28CMSg1r-20261201.mp3 — The federal government says it was the target of an AI-assisted cyberattack. CBC has the details — and our expert panel 

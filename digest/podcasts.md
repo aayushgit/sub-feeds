@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-03 09:10 UTC
+# Podcast episodes · generated 2026-12-03 12:04 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-03 · Front Burner (CBC) · 27 min · How much are we paying for data centres? · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_FRONTBURNER_P/media/frontburner/frontburner-dwOBswzM-20261202.mp3 — We often hear warnings about ways that AI data centres could potentially raise Canadians’ power bills in the near future

@@ -1,11 +1,11 @@
 {
  "https://www.toronto.ca/news/feed/": {
-  "etag": "\"92b24b65102155d31f147dbb5d73dbd8\"",
-  "modified": "Sat, 05 Dec 2026 01:15:41 GMT"
+  "etag": "\"abb6440916c47bd8694d0ecac9306706\"",
+  "modified": "Sun, 06 Dec 2026 03:06:03 GMT"
  },
  "https://news.ontario.ca/newsroom/en/rss/allnews.rss": {
-  "etag": "\"7fe4781117146873355bc80b7a972a4b\"",
-  "modified": "Sat, 05 Dec 2026 10:50:33 GMT"
+  "etag": "\"9ec0de472a21818233a30f275974824c\"",
+  "modified": "Sun, 06 Dec 2026 15:10:37 GMT"
  },
  "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=publicsafetycanada&sort=publishedDate&orderBy=desc&pick=30&format=atom": {
   "etag": "W/\"6ec6-qQCv4X+IMnc588ZRU45QalEyCmc\""
@@ -25,17 +25,17 @@
  "https://www.cbc.ca/webfeed/rss/rss-canada-toronto": {},
  "https://www.cbc.ca/webfeed/rss/rss-canada": {},
  "https://globalnews.ca/toronto/feed/": {
-  "etag": "W/\"f89403171a2c6f415a3706b42d132c23\"",
-  "modified": "Sat, 05 Dec 2026 18:22:24 GMT"
+  "etag": "W/\"2f4dd8d3871e33bb4f51bb207c9841c0\"",
+  "modified": "Sun, 06 Dec 2026 16:21:45 GMT"
  },
  "https://globalnews.ca/canada/feed/": {
-  "etag": "W/\"f89403171a2c6f415a3706b42d132c23\"",
-  "modified": "Sat, 05 Dec 2026 18:22:24 GMT"
+  "etag": "W/\"2f4dd8d3871e33bb4f51bb207c9841c0\"",
+  "modified": "Sun, 06 Dec 2026 16:21:45 GMT"
  },
  "https://news.google.com/rss/search?q=site:ctvnews.ca+toronto+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://www.thestar.com/search/?f=rss&t=article&c=news/gta*&l=50&s=start_time&sd=desc": {
-  "etag": "W/d276614ad3946e78d620c8832d976684",
-  "modified": "Sat, 05 Dec 2026 18:23:04 GMT"
+  "etag": "W/39e91f01c425fe4defcfb31c63e692f8",
+  "modified": "Sun, 06 Dec 2026 16:24:25 GMT"
  },
  "https://news.google.com/rss/search?q=%22Toronto+Fire%22+OR+%22Toronto+firefighters%22+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://news.google.com/rss/search?q=lithium-ion+battery+fire+(Canada+OR+Ontario+OR+Toronto)+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
@@ -51,24 +51,24 @@
   "modified": "Sat, 05 Dec 2026 14:00:50 GMT"
  },
  "https://www.nist.gov/news-events/news/rss.xml": {
-  "etag": "\"1796493662-gzip\"",
-  "modified": "Sat, 05 Dec 2026 18:01:02 GMT"
+  "etag": "\"1796572863-gzip\"",
+  "modified": "Sun, 06 Dec 2026 16:01:03 GMT"
  },
  "https://news.google.com/rss/search?q=site:fsri.org+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://news.google.com/rss/search?q=site:nfpa.org+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://news.google.com/rss/search?q=site:usfa.fema.gov+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://www.preventionweb.net/rss.xml": {
-  "etag": "\"1796471380-gzip\"",
-  "modified": "Sat, 05 Dec 2026 11:49:40 GMT"
+  "etag": "\"1796557968-gzip\"",
+  "modified": "Sun, 06 Dec 2026 11:52:48 GMT"
  },
  "https://news.google.com/rss/search?q=site:urgentcomm.com+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://rss.sciencedirect.com/publication/science/22124209": {
-  "etag": "\"0b33900c1b2a6a21c14b1329071934be\"",
-  "modified": "Sat, 05 Dec 2026 09:08:42 GMT"
+  "etag": "W/\"e76fe6d44385295081238c60654bd044\"",
+  "modified": "Sun, 06 Dec 2026 09:08:34 GMT"
  },
  "https://rss.sciencedirect.com/publication/science/03797112": {
-  "etag": "W/\"88e60dabdf5d270d40f5ee331d119e1f\"",
-  "modified": "Sat, 05 Dec 2026 09:03:32 GMT"
+  "etag": "W/\"1e3aa8974b3c75fea4c45ddcb146ec2a\"",
+  "modified": "Sun, 06 Dec 2026 09:03:27 GMT"
  },
  "https://rss.sciencedirect.com/publication/science/09257535": {
   "etag": "W/\"a72038a9cfabc430712bb7d546047c19\"",
@@ -79,7 +79,7 @@
  "https://api.crossref.org/journals/2192-6395/works?sort=created&order=desc&rows=25": {},
  "https://api.crossref.org/journals/1090-3127/works?sort=created&order=desc&rows=25": {},
  "https://ascelibrary.org/action/showFeed?type=etoc&feed=rss&jc=nhrefo": {
-  "modified": "Sun, 29 Nov 2026 08:02:00 GMT"
+  "modified": "Sun, 06 Dec 2026 08:02:17 GMT"
  },
  "https://www.govtech.com/em.rss": {},
  "https://theconversation.com/ca/topics/natural-disasters-1172/articles.atom": {},
@@ -95,15 +95,15 @@
  "https://news.google.com/rss/search?q=site:iclr.org+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://news.google.com/rss/search?q=site:redcross.ca+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://www.gdacs.org/xml/rss_24h.xml": {
-  "etag": "W/\"3b8a664ce684dd1:0\"",
-  "modified": "Sat, 05 Dec 2026 18:27:35 GMT"
+  "etag": "\"a72728aa9e85dd1:0\"",
+  "modified": "Sun, 06 Dec 2026 16:27:19 GMT"
  },
  "https://www.firehouse.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D": {
-  "modified": "Sat, 05 Dec 2026 18:00:28 GMT"
+  "modified": "Sun, 06 Dec 2026 16:28:52 GMT"
  },
  "https://nhess.copernicus.org/xml/rss2_0.xml": {
-  "etag": "\"6caf-661d7beb75ffa-gzip\"",
-  "modified": "Sat, 05 Dec 2026 00:05:05 GMT"
+  "etag": "\"6caf-661e8863451d3-gzip\"",
+  "modified": "Sat, 05 Dec 2026 20:06:12 GMT"
  },
  "https://api.crossref.org/journals/1547-7355/works?sort=created&order=desc&rows=25": {},
  "https://api.crossref.org/journals/0280-7270/works?sort=created&order=desc&rows=25": {},
@@ -126,10 +126,10 @@
  },
  "https://feeds.soundcloud.com/users/soundcloud:users:252268684/sounds.rss": {},
  "https://www.cbc.ca/podcasting/includes/frontburner.xml": {
-  "modified": "Sat, 05 Dec 2026 07:02:09 GMT"
+  "modified": "Sun, 06 Dec 2026 07:02:02 GMT"
  },
  "https://www.cbc.ca/podcasting/includes/cbcpowerandpolitics.xml": {
-  "modified": "Sat, 05 Dec 2026 12:00:01 GMT"
+  "modified": "Sun, 06 Dec 2026 07:00:24 GMT"
  },
  "https://rss.libsyn.com/shows/540792/destinations/4660057.xml": {
   "etag": "W/\"6725ba1dc01ede335509fdd2da1df075\"",
@@ -139,8 +139,8 @@
   "etag": "W/\"193df92c1ff9cf7c80dae794915ddf3e\""
  },
  "https://podcasts.files.bbci.co.uk/w13xtvb6.rss": {
-  "etag": "\"8674274ca9b72af5887d6d66631c3d8f\"",
-  "modified": "Sun, 29 Nov 2026 14:00:04 GMT"
+  "etag": "\"f7b23e0212e5d187fe6fb1abdf1f9ff5\"",
+  "modified": "Sun, 06 Dec 2026 14:05:05 GMT"
  },
  "https://api.openalex.org/works?search=%22emergency%20management%22%20OR%20%22disaster%20management%22%20OR%20%22disaster%20response%22&filter=from_publication_date:2026-09-25,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%22fire%20service%22%20OR%20firefighter%20OR%20firefighters%20OR%20%22fire%20department%22&filter=from_publication_date:2026-09-25,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
@@ -187,8 +187,8 @@
  "https://news.google.com/rss/search?q=%28%22Ottawa+Fire+Services%22+OR+%22Vancouver+Fire+Rescue%22+OR+%22Calgary+Fire+Department%22+OR+%22Edmonton+Fire+Rescue%22+OR+%22Mississauga+Fire%22+OR+%22Brampton+Fire%22+OR+%22Hamilton+Fire+Department%22+OR+%22Winnipeg+Fire+Paramedic%22+OR+%22Service+de+s%C3%A9curit%C3%A9+incendie+de+Montr%C3%A9al%22%29+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://news.google.com/rss/search?q=%28FDNY+OR+%22London+Fire+Brigade%22+OR+%22Los+Angeles+Fire+Department%22+OR+%22Chicago+Fire+Department%22+OR+%22Fire+and+Rescue+NSW%22+OR+%22Scottish+Fire+and+Rescue%22%29+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://www.fireengineering.com/feed/": {
-  "etag": "W/\"8647d72473ef9377f205e2c19d9cbbb3\"",
-  "modified": "Sat, 05 Dec 2026 16:32:24 GMT"
+  "etag": "W/\"c02bd5282948d72e6b84336a79380c05\"",
+  "modified": "Sun, 06 Dec 2026 12:17:30 GMT"
  },
  "https://api.openalex.org/works?search=%22emergency%20management%22%20OR%20%22disaster%20management%22%20OR%20%22disaster%20response%22&filter=from_publication_date:2026-09-28,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%22fire%20service%22%20OR%20firefighter%20OR%20firefighters%20OR%20%22fire%20department%22&filter=from_publication_date:2026-09-28,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
@@ -374,8 +374,8 @@
   "modified": "Tue, 20 Oct 2026 20:14:53 GMT"
  },
  "https://recoverydiva.com/feed/": {
-  "etag": "W/\"865ad53455d26d9f52c5d97fc3b1070e\"",
-  "modified": "Thu, 03 Dec 2026 21:07:24 GMT"
+  "etag": "W/\"4536d7cf08dd07df56c6b02edac8805d\"",
+  "modified": "Sun, 06 Dec 2026 11:42:11 GMT"
  },
  "https://www.crhnet.ca/": {},
  "https://crhnet.ca/feed/": {
@@ -589,7 +589,7 @@
  "https://api.openalex.org/works?search=%28%22machine%20learning%22%20OR%20%22deep%20learning%22%20OR%20%22large%20language%20model%22%20OR%20%22artificial%20intelligence%22%29%20AND%20%28%22emergency%20medical%20services%22%20OR%20%22fire%20service%22%20OR%20%22emergency%20management%22%20OR%20%22disaster%20response%22%20OR%20dispatch%29&filter=from_publication_date:2026-10-22,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%22incident%20command%22%20OR%20%22incident%20management%20system%22%20OR%20%22situational%20awareness%22%20AND%20emergency%20OR%20%22common%20operating%20picture%22&filter=from_publication_date:2026-10-22,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://www.newswire.ca/rss/news-releases-list.rss": {
-  "modified": "Sat, 05 Dec 2026 18:25:46 GMT"
+  "modified": "Sun, 06 Dec 2026 16:19:51 GMT"
  },
  "https://api.openalex.org/works?search=%22emergency%20management%22%20OR%20%22disaster%20management%22%20OR%20%22disaster%20response%22&filter=from_publication_date:2026-10-23,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%22fire%20service%22%20OR%20firefighter%20OR%20firefighters%20OR%20%22fire%20department%22&filter=from_publication_date:2026-10-23,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
@@ -856,16 +856,16 @@
  "https://api.openalex.org/works?search=%28GIS%20OR%20%22remote%20sensing%22%20OR%20UAV%20OR%20drone%29%20AND%20%28disaster%20OR%20emergency%20OR%20wildfire%20OR%20flood%29&filter=from_publication_date:2026-11-10,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%28%22machine%20learning%22%20OR%20%22deep%20learning%22%20OR%20%22large%20language%20model%22%20OR%20%22artificial%20intelligence%22%29%20AND%20%28%22emergency%20medical%20services%22%20OR%20%22fire%20service%22%20OR%20%22emergency%20management%22%20OR%20%22disaster%20response%22%20OR%20dispatch%29&filter=from_publication_date:2026-11-10,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://onlinelibrary.wiley.com/feed/14677717/most-recent": {
-  "modified": "Sat, 05 Dec 2026 08:42:20 GMT"
+  "modified": "Sun, 06 Dec 2026 08:28:02 GMT"
  },
  "https://onlinelibrary.wiley.com/feed/15396924/most-recent": {
-  "modified": "Sat, 05 Dec 2026 09:10:56 GMT"
+  "modified": "Sun, 06 Dec 2026 08:47:12 GMT"
  },
  "https://onlinelibrary.wiley.com/feed/14685973/most-recent": {
-  "modified": "Sat, 05 Dec 2026 08:50:32 GMT"
+  "modified": "Sun, 06 Dec 2026 08:33:39 GMT"
  },
  "https://onlinelibrary.wiley.com/feed/19444079/most-recent": {
-  "modified": "Sat, 05 Dec 2026 09:45:08 GMT"
+  "modified": "Sun, 06 Dec 2026 09:11:36 GMT"
  },
  "https://api.openalex.org/works?search=%22emergency%20management%22%20OR%20%22disaster%20management%22%20OR%20%22disaster%20response%22&filter=from_publication_date:2026-11-11,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%22fire%20service%22%20OR%20firefighter%20OR%20firefighters%20OR%20%22fire%20department%22&filter=from_publication_date:2026-11-11,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
@@ -879,10 +879,10 @@
  "https://api.openalex.org/works?search=%22disaster%20risk%20governance%22%20OR%20%22emergency%20management%20policy%22%20OR%20%22public%20safety%22%20AND%20governance&filter=from_publication_date:2026-11-11,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22emergency%20management%22%20%7C%20%22disaster%20response%22%20%7C%20%22fire%20service%22%20%7C%20%22disaster%20risk%22&fields=title,url,externalIds,publicationDate,venue,abstract,openAccessPdf&publicationDateOrYear=2026-11-11:&sort=publicationDate:desc": {},
  "https://onlinelibrary.wiley.com/feed/17547121/most-recent": {
-  "modified": "Sat, 05 Dec 2026 09:34:42 GMT"
+  "modified": "Sun, 06 Dec 2026 09:03:50 GMT"
  },
  "https://onlinelibrary.wiley.com/feed/15406210/most-recent": {
-  "modified": "Sat, 05 Dec 2026 09:11:31 GMT"
+  "modified": "Sun, 06 Dec 2026 08:47:38 GMT"
  },
  "https://api.openalex.org/works?search=%28GIS%20OR%20%22remote%20sensing%22%20OR%20UAV%20OR%20drone%29%20AND%20%28disaster%20OR%20emergency%20OR%20wildfire%20OR%20flood%29&filter=from_publication_date:2026-11-11,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%28%22machine%20learning%22%20OR%20%22deep%20learning%22%20OR%20%22large%20language%20model%22%20OR%20%22artificial%20intelligence%22%29%20AND%20%28%22emergency%20medical%20services%22%20OR%20%22fire%20service%22%20OR%20%22emergency%20management%22%20OR%20%22disaster%20response%22%20OR%20dispatch%29&filter=from_publication_date:2026-11-11,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
@@ -1070,5 +1070,23 @@
  "https://api.openalex.org/works?search=%28GIS%20OR%20%22remote%20sensing%22%20OR%20UAV%20OR%20drone%29%20AND%20%28disaster%20OR%20emergency%20OR%20wildfire%20OR%20flood%29&filter=from_publication_date:2026-11-25,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%28%22machine%20learning%22%20OR%20%22deep%20learning%22%20OR%20%22large%20language%20model%22%20OR%20%22artificial%20intelligence%22%29%20AND%20%28%22emergency%20medical%20services%22%20OR%20%22fire%20service%22%20OR%20%22emergency%20management%22%20OR%20%22disaster%20response%22%20OR%20dispatch%29&filter=from_publication_date:2026-11-25,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%22incident%20command%22%20OR%20%22incident%20management%20system%22%20OR%20%22situational%20awareness%22%20AND%20emergency%20OR%20%22common%20operating%20picture%22&filter=from_publication_date:2026-11-25,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
- "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22emergency%20management%22%20%7C%20%22disaster%20response%22%20%7C%20%22fire%20service%22%20%7C%20%22disaster%20risk%22&fields=title,url,externalIds,publicationDate,venue,abstract,openAccessPdf&publicationDateOrYear=2026-11-25:&sort=publicationDate:desc": {}
+ "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22emergency%20management%22%20%7C%20%22disaster%20response%22%20%7C%20%22fire%20service%22%20%7C%20%22disaster%20risk%22&fields=title,url,externalIds,publicationDate,venue,abstract,openAccessPdf&publicationDateOrYear=2026-11-25:&sort=publicationDate:desc": {},
+ "https://www.firefightingincanada.com/feed/": {
+  "etag": "\"bc6dc4856d0107d58427349cd5c4af69\"",
+  "modified": "Fri, 04 Dec 2026 15:34:13 GMT"
+ },
+ "https://api.openalex.org/works?search=%22emergency%20management%22%20OR%20%22disaster%20management%22%20OR%20%22disaster%20response%22&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.openalex.org/works?search=%22fire%20service%22%20OR%20firefighter%20OR%20firefighters%20OR%20%22fire%20department%22&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.openalex.org/works?search=%22wildfire%20evacuation%22%20OR%20%22wildland-urban%20interface%22%20OR%20%22evacuation%20planning%22&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.openalex.org/works?search=%22lithium-ion%22%20AND%20%28%22thermal%20runaway%22%20OR%20fire%29&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.openalex.org/works?search=%22emergency%20call%22%20OR%20%22public%20safety%20answering%20point%22%20OR%20%22emergency%20communication%22%20OR%20%22next%20generation%20911%22&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.openalex.org/works?search=%22urban%20search%20and%20rescue%22%20OR%20%22collapsed%20building%22%20OR%20%22search%20and%20rescue%22&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.openalex.org/works?search=%22flood%20insurance%22%20OR%20%22catastrophe%20bond%22%20OR%20%22disaster%20finance%22%20OR%20%22insured%20losses%22&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.openalex.org/works?search=%22community%20resilience%22%20OR%20%22social%20vulnerability%22%20OR%20%22disaster%20recovery%22&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.openalex.org/works?search=%22early%20warning%22%20OR%20%22public%20alerting%22%20OR%20%22risk%20communication%22%20OR%20%22emergency%20alert%22&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.openalex.org/works?search=%22disaster%20risk%20governance%22%20OR%20%22emergency%20management%20policy%22%20OR%20%22public%20safety%22%20AND%20governance&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22emergency%20management%22%20%7C%20%22disaster%20response%22%20%7C%20%22fire%20service%22%20%7C%20%22disaster%20risk%22&fields=title,url,externalIds,publicationDate,venue,abstract,openAccessPdf&publicationDateOrYear=2026-11-26:&sort=publicationDate:desc": {},
+ "https://api.openalex.org/works?search=%28GIS%20OR%20%22remote%20sensing%22%20OR%20UAV%20OR%20drone%29%20AND%20%28disaster%20OR%20emergency%20OR%20wildfire%20OR%20flood%29&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.openalex.org/works?search=%28%22machine%20learning%22%20OR%20%22deep%20learning%22%20OR%20%22large%20language%20model%22%20OR%20%22artificial%20intelligence%22%29%20AND%20%28%22emergency%20medical%20services%22%20OR%20%22fire%20service%22%20OR%20%22emergency%20management%22%20OR%20%22disaster%20response%22%20OR%20dispatch%29&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
+ "https://api.openalex.org/works?search=%22incident%20command%22%20OR%20%22incident%20management%20system%22%20OR%20%22situational%20awareness%22%20AND%20emergency%20OR%20%22common%20operating%20picture%22&filter=from_publication_date:2026-11-26,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {}
 }

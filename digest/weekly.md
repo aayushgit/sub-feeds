@@ -1,4 +1,4 @@
-# Weekly feed digest · generated 2026-12-06 16:27 UTC
+# Weekly feed digest · generated 2026-12-06 18:17 UTC
 Last 8 days. Each line: date · source · title · link — short summary. Open the link before relying on any detail.
 
 ## City of Toronto
@@ -48,6 +48,7 @@ Last 8 days. Each line: date · source · title · link — short summary. Open 
 
 ## Fire service
 - 2026-12-05 · IAFC (via Google News) · Washington Update: FirstNet & Fire Apparatus Legislation - The International Association of Fire Chiefs · https://www.iafc.org/news/washington-update-december-4/
+- 2026-12-05 · IAFC (via Google News) · Critical Thinking Academy | Fire Service Leadership | IAFC - The International Association of Fire Chiefs · https://www.iafc.org/event/critical-thinking-academy-cta-cohort-3/
 - 2026-12-05 · Firehouse · Firefighters Unable to Locate House Fire That Killed Cumberland County, PA, Couple · https://www.firehouse.com/operations-training/news/55423296/firefighters-unable-to-locate-house-fire-that-killed-cumberland-county-pa-couple — A helicopter spotted a fire in Cooke Township, but firefighters could not locate the home until they
 - 2026-12-04 · Firefighting in Canada · Facing the new wildfire reality · https://www.firefightingincanada.com/facing-the-new-wildfire-reality/ — Wildfire is the constantly evolving enemy, and in this …
 - 2026-12-04 · Firehouse · Nepotism Ordinance Derails Lexington, KY, Fire Chief's Brief Reign · https://www.firehouse.com/careers-education/video/55423055/nepotism-ordinance-derails-lexington-ky-fire-chiefs-reign — Newly named Lexington Fire Chief Joey Harris' brother also works for the department, which is not al
@@ -59,7 +60,6 @@ Last 8 days. Each line: date · source · title · link — short summary. Open 
 - 2026-12-04 · IAFC (via Google News) · Lithium-Ion Battery Fires & Firefighter Safety | IAFC - The International Association of Fire Chiefs · https://www.iafc.org/event/coffee-with-shss-would-your-department-respond-differently-today/
 - 2026-12-03 · Firefighting in Canada · Biocontamination: The hierarchy of controls and a Canadian opportunity to reduce exposure through safer live-fire training · https://www.firefightingincanada.com/biocontamination-the-hierarchy-of-controls-and-a-canadian-opportunity-to-reduce-exposure-through-safer-live-fire-training/ — Every fire is an exposure event
 - 2026-12-03 · IAFC (via Google News) · Paul Boissonneault, Director-at-Large, Canadian Division - IAFC - The International Association of Fire Chiefs · https://www.iafc.org/person/paul-boissonneault/
-- 2026-12-03 · IAFC (via Google News) · Fire Chief/Assistant Public Safety Director in Springville, Utah - The International Association of Fire Chiefs · https://careers.iafc.org/job/fire-chief-assistant-public-safety-director-springville-utah-2471
 - 2026-12-02 · Firefighting in Canada · Baby boom in Penticton! · https://www.firefightingincanada.com/baby-boom-in-penticton/ — In an exceedingly rare event, nine firefighters at the …
 - 2026-12-02 · Canadian Firefighter magazine · UCalgary and French researchers partner on wildfire evacuation modelling for mountain communities · https://www.cdnfirefighter.com/ucalgary-and-french-researchers-partner-on-wildfire-evacuation-modelling-for-mountain-communities/ — Dec. 2, 2026, Calgary, Alta. – A new international …
 - 2026-12-01 · Firefighting in Canada · The Harbour Grace Volunteer Fire Brigade Top of the Ladder Club officially opens The Bell Tower Site · https://www.firefightingincanada.com/the-harbour-grace-volunteer-fire-brigade-top-of-the-ladder-club-officially-opens-the-bell-tower-site/ — December 1, 2026, Harbour Grace, N.L — The Harbour …
@@ -68,6 +68,8 @@ Last 8 days. Each line: date · source · title · link — short summary. Open 
 - 2026-11-30 · Canadian Firefighter magazine · Supporting mental health for loved ones of Canadian firefighters · https://www.cdnfirefighter.com/supporting-mental-health-for-loved-ones-of-canadian-firefighters/ — Life in the fire service impacts the whole home. Explore essential mental wellness insights and supp
 
 ## Other fire departments
+- 2026-12-06 · Fire Engineering · One Person Killed in TN House Fire · https://www.fireengineering.com/firefighting/one-person-killed-in-tn-house-fire/ — A house fire in Kingsport on Saturday afternoon resulted in one death. Firefighters controlled the b
+- 2026-12-06 · Fire Engineering · Man, 58, Critically Hurt in HI House Fire · https://www.fireengineering.com/firefighting/man-58-critically-hurt-in-hi-house-fire/ — A fire in a Kaneohe three-story multifamily building hospitalized a 58-year-old man in critical cond
 - 2026-12-06 · Google News: Canadian fire departments · Quick-thinking North Battleford firefighter honoured for helping save woman's life - WestCentralOnline · https://westcentralonline.com/articles/quick-thinking-north-battleford-firefighter-honoured-for-helping-save-womans-life
 - 2026-12-06 · Fire Engineering · Crews Battle Fire at Abandoned St. Louis Warehouse · https://www.fireengineering.com/firefighting/crews-battle-vacant-st-louis-warehouse-fire/ — St. Louis firefighters battled a heavy fire in an abandoned five-story warehouse near downtown, mark
 - 2026-12-05 · Google News: big international fire services · Car Flips onto Roof, Traps Woman on Upper East Side - Wisevoter · https://wisevoter.com/world/us/ny/new-york-city/2026/12/05/car-flips-roof-traps-woman-upper-east-side
@@ -81,20 +83,18 @@ Last 8 days. Each line: date · source · title · link — short summary. Open 
 - 2026-12-05 · Fire Engineering · Worker Hospitalized After Gas Explosion at MA House · https://www.fireengineering.com/firefighting/worker-hospitalized-after-gas-explosion-at-ma-house/ — A gas line ruptured during solar maintenance caused a Methuen house explosion and fire, injuring one
 - 2026-12-05 · Fire Engineering · Firefighter Injured in CT House Fire · https://www.fireengineering.com/firefighting/firefighter-injured-in-ct-house-fire/ — A fire in a Hartford multifamily home injured one firefighter, displaced residents, and is under inv
 - 2026-12-05 · Google News: big international fire services · FDNY Paramedics Rescue Woman From Brooklyn Garage Fire - Wisevoter · https://wisevoter.com/world/us/ny/new-york-city/2026/12/05/fdny-paramedics-rescue-woman-bergen-beach-fire
-- 2026-12-05 · Fire Engineering · A Year End Reflection: Leadership, Growth, and Preparing for 2027 · https://www.fireengineering.com/firefighting/fire-leadership/a-year-end-reflection-leadership-growth-and-preparing-for-2027/ — Dave McGlynn takes an honest look back at the challenges, setbacks, and accomplishments that shaped 
 - 2026-12-05 · Google News: Canadian fire departments · Union pushes for staff increase after house fire sidelines Brandon's ambulances - CBC · https://www.cbc.ca/news/canada/manitoba/fire-brandon-ambulance-staff-needed-9.7446696
 - 2026-12-05 · Google News: big Canadian fire services · Calgary Fire Department bills operator $4.2M for landfill fire response - Global News · https://globalnews.ca/news/12180155/calgary-landfill-fire-bill-ecco-recycling/
-- 2026-12-04 · Fire Engineering · First-Due Recommended Firefighter Performance Criteria · https://www.fireengineering.com/features/first-due-recommended-firefighter-performance-criteria/ — Firefighter and community safety and response success are dependent on the firefighter being well-tr
 
 ## Labour, public policy and finance
 - 2026-12-06 · Google News: firefighter and paramedic bargaining · Florida firefighters fired over bug-zapper hazing get jobs back - Treasure Coast News · https://www.tcpalm.com/story/news/crime/st-lucie-county/2026/12/06/florida-firefighters-reinstated-suspensions-lifted-after-hazing-case-st-lucie-county-union/93113723007/
 - 2026-12-06 · Google News: Canadian public policy and fiscal · Alto Seeks Land Access for Ontario Rail Studies - Wisevoter · https://wisevoter.com/world/ca/on/2026/12/06/alto-offers-ontario-landowners-pay-rail-studies
 - 2026-12-05 · Google News: Canadian public policy and fiscal · Canada Post Stamp Prices to Rise March 22 - Wisevoter · https://wisevoter.com/world/ca/2026/12/05/canada-post-stamp-prices-rise-march-2027
 - 2026-12-05 · Google News: Canadian public policy and fiscal · Ottawa sacrifices principle for political gain - Frontier Centre For Public Policy · https://frontiercentre.org/2026/12/05/ottawa-sacrifices-principle-for-political-gain/
+- 2026-12-05 · Google News: Canadian public policy and fiscal · What Ottawa forgets when it governs like a boardroom - Todayville · https://www.todayville.com/what-ottawa-forgets-when-it-governs-like-a-boardroom/
 - 2026-12-05 · Google News: firefighter and paramedic bargaining · FATAL SOUTHINGTON HOUSE FIRE REIGNITES DEBATE OVER FIREFIGHTER STAFFING - Firefighter Close Calls · https://www.firefighterclosecalls.com/fatal-southington-house-fire-reignites-debate-over-firefighter-staffing/
 - 2026-12-05 · Google News: Ontario municipal finance · Canandaigua to Consider Property Tax Exemption for Disabled Veterans - Finger Lakes Daily News · https://www.fingerlakesdailynews.com/local/canandaigua-to-consider-property-tax-exemption-for-disabled-veterans/
 - 2026-12-05 · Google News: Canadian public policy and fiscal · PPHC Enters Canada With Rubicon Strategy Acquisition Worth Up To C$100 Million (US$70.2 Million) - Pulse 2.0 · https://pulse2.com/pphc-enters-canada-with-rubicon-strategy-acquisition-worth-up-to-c100-million-us70-2-million/
-- 2026-12-05 · Google News: Canadian public policy and fiscal · Talk Chosen to Represent Canada at Eurovision - Wisevoter · https://wisevoter.com/world/ca/2026/12/05/talk-selected-canada-eurovision-2027
 - 2026-12-05 · Google News: Ontario municipal finance · Montreal’s plan to dig through taxpayers’ pockets hits roadblocks - CTV News · https://www.ctvnews.ca/canada/article/montreals-plan-to-dig-through-taxpayers-pockets-hits-roadblocks/
 - 2026-12-05 · Google News: Ontario municipal finance · Proposed Vancouver budget sees 10.5% property tax hike a year after freeze - CBC · https://www.cbc.ca/news/canada/british-columbia/vancouver-proposed-2027-budget-9.7449082
 - 2026-12-04 · Google News: Ontario municipal finance · 2 New CRA Benefit Payments For Ontario Residents In December 2026 - INC News · https://immigrationnewscanada.ca/cra-benefit-payments-ontario-dec-2026/
@@ -125,6 +125,7 @@ Last 8 days. Each line: date · source · title · link — short summary. Open 
 - 2026-11-30 · Canadian Underwriter (via Google News) · Nunavut community arena replacement plans stalled until insurance claim settlement following fire - Canadian Underwriter · https://canadianunderwriter.ca/news/claims/nunavut-community-arena-replacement-plans-stalled-until-insurance-claim-settlement-following-fire/
 
 ## Policy, technology and communications
+- 2026-12-06 · Google News: drones and RPAS in public safety · Pueblo Police Drone Finds 3 People and a Bearded Dragon Lost in Smoke - DroneXL · https://dronexl.co/2026/12/06/pueblo-police-drone-thermal-lake-minnequa-fire-rescue/
 - 2026-12-06 · Google News: emergency dispatch operations · $1.9M Federal Grant will Enhance Emergency Response in Mercer County - TAPinto · https://www.tapinto.net/towns/hamilton-and-robbinsville/articles/1-9m-federal-grant-will-enhance-emergency-response-in-mercer-county
 - 2026-12-06 · Google News: public safety communications · MoFA to showcase smart consular services and youth perspectives on AI at GITEX GLOBAL 2026 - وزارة الخارجية الإماراتية · https://www.mofa.gov.ae/en/MediaHub/News/2026/12/6/uae-artificial-intelligence
 - 2026-12-06 · Google News: incident command and IMS · Boston Activates Incident Command for MassHealth Work Rules - Wisevoter · https://wisevoter.com/world/us/ma/boston/2026/12/06/boston-incident-command-masshealth-work-requirements
@@ -149,15 +150,15 @@ Last 8 days. Each line: date · source · title · link — short summary. Open 
 - 2026-12-05 · Google News: public alerting · Kimmel says we're 'in trouble' after reaction to emergency alert joke - Shelby Star · https://www.shelbystar.com/embed/video/92857177007/
 - 2026-12-05 · Google News: GIS and remote sensing in emergencies · AgriStack creates 11.64 crore farmer IDs ahead of schedule - The Avenue Mail · https://avenuemail.in/india-creates-11-64-crore-farmer-ids-agristack/
 - 2026-12-05 · Google News: public alerting · Local authorities to be onboarded onto MySiren for faster disaster alerts - NST Online · https://www.nst.com.my/amp/news/nation/2026/12/1592999/local-authorities-be-onboarded-mysiren-faster-disaster-alerts
-- 2026-12-05 · Google News: emergency dispatch operations · Colombia turns to preventive voltage adjustment as El Niño strains power reserves - London Daily News · https://www.londondaily.news/colombia-turns-to-preventive-voltage-adjustment-as-el-nino-strains-power-reserves/
 
 ## Agencies and research centres
+- 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 5.3M, Depth:10km) in Indonesia 06/12/2026 17:33 UTC, 240 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581346 — On 12/6/2026 5:33:52 PM, an earthquake occurred in Indonesia potentially affecting 240 thousand in 1
+- 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 4.7M, Depth:10km) in Antarctic Peninsula 06/12/2026 16:17 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581344 — On 12/6/2026 4:17:48 PM, an earthquake occurred in Antarctic Peninsula potentially affecting No peop
 - 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 4.6M, Depth:126.504km) in Indonesia 06/12/2026 13:50 UTC, 950 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581333 — On 12/6/2026 1:50:44 PM, an earthquake occurred in Indonesia potentially affecting 950 thousand in 1
 - 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 5.2M, Depth:10km) in Southeast Of Loyalty Islands 06/12/2026 12:47 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581327 — On 12/6/2026 12:47:38 PM, an earthquake occurred in Southeast Of Loyalty Islands potentially affecti
 - 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 4.9M, Depth:10km) in Papua New Guinea 06/12/2026 12:17 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581323 — On 12/6/2026 12:17:48 PM, an earthquake occurred in Papua New Guinea potentially affecting No people
-- 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 5.6M, Depth:10km) in Papua New Guinea 06/12/2026 12:21 UTC, Few people affected in MMI>=III. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581321 — On 12/6/2026 12:21:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few peopl
-- 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 4.8M, Depth:10km) in Papua New Guinea 06/12/2026 11:40 UTC, Few people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581315 — On 12/6/2026 11:40:27 AM, an earthquake occurred in Papua New Guinea potentially affecting Few peopl
 - 2026-12-06 · FEMA (via Google News) · Designated Areas: Disaster 4957 - FEMA (.gov) · https://www.fema.gov/disaster/4957/designated-areas
+- 2026-12-06 · FEMA (via Google News) · Guam Residents Have Until December 7 to Apply for FEMA Disaster Assistance - FEMA (.gov) · https://www.fema.gov/press-release/20261207/guam-residents-have-until-december-7-apply-fema-disaster-assistance
 - 2026-12-05 · UL FSRI (via Google News) · NERIS Login - Fire Safety Research Institute - NERIS · https://neris.fsri.org/admin/account
 - 2026-12-04 · NFPA (via Google News) · Vehicle Display Authorization - National Fire Protection Association (NFPA) · https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Conference/2027/Vehicle-Trailer-Display-Authorization-Form.pdf?rev=009182bedcc2422996577f8273fbd573&hash=80E4BF7853688EEB5A2FD8383FBB3DD9
 - 2026-12-04 · NFPA (via Google News) · Exhibitor Appointed Contractor (EAC) Notification Form - National Fire Protection Association (NFPA) · https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Conference/2027/EAC-Form.pdf?rev=7ab4ea15c902446585558bf1b2dc055f&hash=BE7C21EF9E2A3D7871AA6CBE1C48302D
@@ -176,7 +177,6 @@ Last 8 days. Each line: date · source · title · link — short summary. Open 
 - 2026-12-03 · UL FSRI (via Google News) · Litchfield Fire Department - NERIS · https://neris.fsri.org/departments/FD27093726/stations
 - 2026-12-03 · NFPA (via Google News) · Remote Scan Instructions Complete - National Fire Protection Association (NFPA) · https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/Research-Foundation/Current-projects/female-firefighter-remote-scan-instructions.pdf?rev=32cb9f2908f3472a9c9918803b228080&hash=5974A5FC5410D853E87E7FF27D4E02AF
 - 2026-12-03 · Canadian Red Cross (via Google News) · News Releases : british-columbia - Red Cross · https://www.redcross.ca/about-us/media-news/news-releases/region/british-columbia?form=26HolidayGTMatchMWF
-- 2026-12-02 · Canadian Red Cross (via Google News) · Donate to our Canadian Red Cross Fund - Red Cross · https://www.redcross.ca/vanity/fattruck
 
 ## Blogs and newsletters
 - 2026-12-06 · Recovery Diva (Claire Rubin) · Personal Preparedness · https://recoverydiva.com/2026/12/06/personal-preparedness-2/ — I’m an emergency response planner. Here’s what’s in my pantry. Knowing what kinds of food, water and

@@ -1,12 +1,9 @@
-# Daily feed digest · generated 2026-12-06 16:27 UTC
+# Daily feed digest · generated 2026-12-06 18:17 UTC
 Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first seen in the last 24 hours, so not in yesterday's digest); unread items come first in each section. Open the link before relying on any detail.
 
 ## City of Toronto
 - 🆕 2026-12-05 · Toronto Open Data (newest datasets) · Music Venues, Spaces, Studios & Stores · https://open.toronto.ca/dataset/music-venues-spaces-studios-stores
 - 2026-12-04 · TRCA news · Thornhill SNAP Celebrates Seven Years of Local Action and Community Impact · https://trca.ca/news/thornhill-snap-completed/
-
-## Government
-- 2026-12-04 · Ontario Newsroom · Ontario Protecting Firefighter Health and Safety · https://news.ontario.ca/en/backgrounder/1008364/ontario_protecting_firefighter_health_and_safety
 
 ## News
 - 🆕 2026-12-06 · Google News: emergency management Canada · Canada's Armed Forces heading to Rankin Inlet - CBC · https://www.cbc.ca/news/canada/north/canada-armed-forces-heading-to-rankin-inlet-9.7450117
@@ -22,9 +19,12 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 
 ## Fire service
 - 🆕 2026-12-05 · IAFC (via Google News) · Washington Update: FirstNet & Fire Apparatus Legislation - The International Association of Fire Chiefs · https://www.iafc.org/news/washington-update-december-4/
+- 🆕 2026-12-05 · IAFC (via Google News) · Critical Thinking Academy | Fire Service Leadership | IAFC - The International Association of Fire Chiefs · https://www.iafc.org/event/critical-thinking-academy-cta-cohort-3/
 - 2026-12-05 · Firehouse · Firefighters Unable to Locate House Fire That Killed Cumberland County, PA, Couple · https://www.firehouse.com/operations-training/news/55423296/firefighters-unable-to-locate-house-fire-that-killed-cumberland-county-pa-couple
 
 ## Other fire departments
+- 🆕 2026-12-06 · Fire Engineering · One Person Killed in TN House Fire · https://www.fireengineering.com/firefighting/one-person-killed-in-tn-house-fire/
+- 🆕 2026-12-06 · Fire Engineering · Man, 58, Critically Hurt in HI House Fire · https://www.fireengineering.com/firefighting/man-58-critically-hurt-in-hi-house-fire/
 - 🆕 2026-12-06 · Google News: Canadian fire departments · Quick-thinking North Battleford firefighter honoured for helping save woman's life - WestCentralOnline · https://westcentralonline.com/articles/quick-thinking-north-battleford-firefighter-honoured-for-helping-save-womans-life
 - 🆕 2026-12-06 · Fire Engineering · Crews Battle Fire at Abandoned St. Louis Warehouse · https://www.fireengineering.com/firefighting/crews-battle-vacant-st-louis-warehouse-fire/
 - 🆕 2026-12-05 · Google News: big international fire services · Car Flips onto Roof, Traps Woman on Upper East Side - Wisevoter · https://wisevoter.com/world/us/ny/new-york-city/2026/12/05/car-flips-roof-traps-woman-upper-east-side
@@ -33,8 +33,6 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-05 · Google News: big international fire services · FDNY marshals arrest 7 amid 'startling' rise in intentionally set fires - Gothamist · https://gothamist.com/news/fdny-marshals-arrest-7-amid-startling-rise-in-intentionally-set-fires
 - 🆕 2026-12-05 · Google News: Canadian fire departments · ‘Embarrassing:’ Council fends off proposal to cut $28 million from police in favour of firefighters - Yahoo News Canada · https://ca.news.yahoo.com/embarrassing-council-fends-off-proposal-205845184.html
 - 🆕 2026-12-05 · Google News: big Canadian fire services · Residents displaced following balcony fire in Avalon townhouse - CTV News · https://www.ctvnews.ca/toronto/ottawa/article/residents-displaced-following-balcony-fire-in-avalon-townhouse/
-- 🆕 2026-12-05 · Fire Engineering · Worker Hospitalized After Gas Explosion at MA House · https://www.fireengineering.com/firefighting/worker-hospitalized-after-gas-explosion-at-ma-house/
-- 🆕 2026-12-05 · Fire Engineering · Firefighter Injured in CT House Fire · https://www.fireengineering.com/firefighting/firefighter-injured-in-ct-house-fire/
 
 ## Labour, public policy and finance
 - 🆕 2026-12-06 · Google News: firefighter and paramedic bargaining · Florida firefighters fired over bug-zapper hazing get jobs back - Treasure Coast News · https://www.tcpalm.com/story/news/crime/st-lucie-county/2026/12/06/florida-firefighters-reinstated-suspensions-lifted-after-hazing-case-st-lucie-county-union/93113723007/
@@ -52,6 +50,7 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 2026-12-04 · Canadian Underwriter (via Google News) · What new Ontario e-bike rules mean for brokers - Canadian Underwriter · https://canadianunderwriter.ca/news/claims/what-new-ontario-e-bike-rules-mean-for-brokers/
 
 ## Policy, technology and communications
+- 🆕 2026-12-06 · Google News: drones and RPAS in public safety · Pueblo Police Drone Finds 3 People and a Bearded Dragon Lost in Smoke - DroneXL · https://dronexl.co/2026/12/06/pueblo-police-drone-thermal-lake-minnequa-fire-rescue/
 - 🆕 2026-12-06 · Google News: emergency dispatch operations · $1.9M Federal Grant will Enhance Emergency Response in Mercer County - TAPinto · https://www.tapinto.net/towns/hamilton-and-robbinsville/articles/1-9m-federal-grant-will-enhance-emergency-response-in-mercer-county
 - 🆕 2026-12-06 · Google News: public safety communications · MoFA to showcase smart consular services and youth perspectives on AI at GITEX GLOBAL 2026 - وزارة الخارجية الإماراتية · https://www.mofa.gov.ae/en/MediaHub/News/2026/12/6/uae-artificial-intelligence
 - 🆕 2026-12-06 · Google News: incident command and IMS · Boston Activates Incident Command for MassHealth Work Rules - Wisevoter · https://wisevoter.com/world/us/ma/boston/2026/12/06/boston-incident-command-masshealth-work-requirements
@@ -61,19 +60,18 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-06 · Google News: emergency tech and AI · Police Drone Helps Firefighters Find 3 People and a Bearded Dragon Trapped Near a Colorado Lake - AOL.com · https://www.aol.com/articles/police-drone-helps-firefighters-3-120025000.html
 - 🆕 2026-12-06 · Google News: incident command and IMS · A pre-K pivot for Texas school vouchers? Gina Hinojosa is weighing the idea. - Houston Chronicle · https://www.houstonchronicle.com/politics/texas/article/school-vouchers-prek-22525787.php
 - 🆕 2026-12-06 · Google News: public safety communications · Augusta County area emergency services transition to new regional public safety radio system - Rocktown Now · https://rocktownnow.com/news/218812-augusta-county-area-emergency-services-transition-to-new-regional-public-safety-radio-system/
-- 🆕 2026-12-06 · Google News: emergency tech and AI · Fire destroys part of Mamprobi Police Quarters in Accra, firefighters stop it spreading - 3News · https://3news.com/news/mamprobi-police-quarters-fire
 
 ## Agencies and research centres
+- 🆕 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 5.3M, Depth:10km) in Indonesia 06/12/2026 17:33 UTC, 240 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581346
+- 🆕 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 4.7M, Depth:10km) in Antarctic Peninsula 06/12/2026 16:17 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581344
 - 🆕 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 4.6M, Depth:126.504km) in Indonesia 06/12/2026 13:50 UTC, 950 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581333
-- 🆕 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 5.2M, Depth:10km) in Southeast Of Loyalty Islands 06/12/2026 12:47 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581327
-- 🆕 2026-12-06 · GDACS orange and red alerts · Green earthquake (Magnitude 4.9M, Depth:10km) in Papua New Guinea 06/12/2026 12:17 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581323
 - 🆕 2026-12-06 · FEMA (via Google News) · Designated Areas: Disaster 4957 - FEMA (.gov) · https://www.fema.gov/disaster/4957/designated-areas
+- 🆕 2026-12-06 · FEMA (via Google News) · Guam Residents Have Until December 7 to Apply for FEMA Disaster Assistance - FEMA (.gov) · https://www.fema.gov/press-release/20261207/guam-residents-have-until-december-7-apply-fema-disaster-assistance
 - 🆕 2026-12-05 · UL FSRI (via Google News) · NERIS Login - Fire Safety Research Institute - NERIS · https://neris.fsri.org/admin/account
 - 2026-12-04 · NFPA (via Google News) · Vehicle Display Authorization - National Fire Protection Association (NFPA) · https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Conference/2027/Vehicle-Trailer-Display-Authorization-Form.pdf?rev=009182bedcc2422996577f8273fbd573&hash=80E4BF7853688EEB5A2FD8383FBB3DD9
 - 2026-12-04 · NFPA (via Google News) · Exhibitor Appointed Contractor (EAC) Notification Form - National Fire Protection Association (NFPA) · https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Conference/2027/EAC-Form.pdf?rev=7ab4ea15c902446585558bf1b2dc055f&hash=BE7C21EF9E2A3D7871AA6CBE1C48302D
 - 2026-12-04 · NFPA (via Google News) · SAN ANTONIO FIRE PREVENTION DIVISION 1901 SOUTH ALAMO STREET SAN ANTONIO, TEXAS 78204 - National Fire Protection Association (NFPA) · https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Conference/2027/Fire-Marshall-Regulations.pdf?rev=5ed7f0a5f45a43ad8c3295b29e63fd47&hash=EFFEA27E46EF201346B9B6162D82A3A5
 - 2026-12-04 · PreventionWeb · The Watchers · https://www.preventionweb.net/organization/watchers
-- 2026-12-04 · UL FSRI (via Google News) · Fire Dynamics and Fire Modeling Research - UL Research Institutes' Fire Safety Research Institute · https://fsri.org/index.php/research/fire-dynamics
 
 ## Blogs and newsletters
 - 🆕 2026-12-06 · Recovery Diva (Claire Rubin) · Personal Preparedness · https://recoverydiva.com/2026/12/06/personal-preparedness-2/

@@ -1,4 +1,4 @@
-# New papers · generated 2026-12-09 22:33 UTC
+# New papers · generated 2026-12-10 00:22 UTC
 Research first seen in the last ~30 hours (journal feeds, Crossref, OpenAlex, arXiv, Semantic Scholar), most on-topic first. Each line: date · venue · title · link · open-access link if any — start of abstract.
 
 - 2026-12-09 · Disaster Medicine and Public Health Preparedness · Validation of the Korean version of General Disaster Preparedness Belief Scale in an Earthquake-Affected Population: Implications for Public Health Preparedness · https://doi.org/10.1017/dmp.2026.10502 — Abstract Objective This study aimed to culturally adapt the General Disaster Preparedness Belief (GDPB) Scale in Korean communities and evaluate its psychometri

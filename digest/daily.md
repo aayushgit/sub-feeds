@@ -1,4 +1,4 @@
-# Daily feed digest · generated 2026-12-09 22:33 UTC
+# Daily feed digest · generated 2026-12-10 00:22 UTC
 Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first seen in the last 24 hours, so not in yesterday's digest); unread items come first in each section. Open the link before relying on any detail.
 
 ## City of Toronto
@@ -12,6 +12,9 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 2026-12-08 · Natural Resources Canada · Minister Hodgson to make Critical Minerals Production and Resilience Alliance announcement · https://www.canada.ca/en/natural-resources-canada/news/2026/12/minister-hodgson-to-make-critical-minerals-production-and-resilience-alliance-announcement.html
 
 ## News
+- 🆕 2026-12-09 · Google News: urban search and rescue · Electoral Board hears objections to petitions filed by two QPS candidates - Herald-Whig · https://whig.com/2026/12/09/electoral-board-hears-objections-to-petitions-filed-by-two-qps-candidates/
+- 🆕 2026-12-09 · Google News: lithium-ion fire Canada · Lithium-ion battery sparks fire at East Providence warehouse - Yahoo · https://www.yahoo.com/news/videos/lithium-ion-battery-sparks-fire-232441205.html
+- 🆕 2026-12-09 · Google News: lithium-ion fire Canada · Rancho Cordova warehouse fire keeps reigniting. Battery removal is weeks away - NewsBreak: Local News & Alerts · https://www.newsbreak.com/the-sacramento-bee-1592486/5059050564777-rancho-cordova-warehouse-fire-keeps-reigniting-battery-removal-is-weeks-away
 - 🆕 2026-12-09 · Google News: urban search and rescue · NC Search and Rescue teams train for structural collapse emergencies - WWAYTV3 · https://www.wwaytv3.com/nc-search-and-rescue-teams-train-for-structural-collapse-emergencies/
 - 🆕 2026-12-09 · Canadian Press via Newswire (Canada) · Government of Canada invests in critical minerals in Saskatchewan · https://www.newswire.ca/news-releases/government-of-canada-invests-in-critical-minerals-in-saskatchewan-890657481.html
 - 🆕 2026-12-09 · Google News: lithium-ion fire Canada · Security Guards Keep 24-Hour Watch at Rancho Cordova Auto Parts Site as Battery Fire Flares Again - Wisevoter · https://wisevoter.com/world/us/ca/rancho-cordova/2026/12/09/rancho-cordova-auto-parts-battery-fire-watch
@@ -19,9 +22,6 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-09 · Google News: disaster insurance Canada · Ontario Auto Insurers: Tariffs May Raise Repair Costs - Collision Repair Mag · https://www.collisionrepairmag.com/news/auto-insurance/article/16580857/insurance-bureau-of-canada-ibc-ontario-auto-insurers-tariffs-may-raise-repair-costs
 - 🆕 2026-12-09 · Canadian Press via Newswire (Canada) · Media advisory - Minister Joly will present her vision for the industrial future of Canada before the Montreal Council on Foreign Relations · https://www.newswire.ca/news-releases/media-advisory-minister-joly-will-present-her-vision-for-the-industrial-future-of-canada-before-the-montreal-council-on-foreign-relations-838711107.html
 - 🆕 2026-12-09 · Google News: 9-1-1 Canada · Orillia Man's Driver's Licence Suspended for 7 Days After Warn-Range Breath Reading - Wisevoter · https://wisevoter.com/world/ca/on/orillia/2026/12/09/orillia-driver-licence-suspended-warn-range-reading
-- 🆕 2026-12-09 · Canadian Press via Newswire (Canada) · Vail Resorts Reports First Quarter Fiscal 2027 and Season Pass Sales Results, Reaffirms Fiscal 2027 Guidance and Announces 2027 Capital Plan · https://www.newswire.ca/news-releases/vail-resorts-reports-first-quarter-fiscal-2027-and-season-pass-sales-results-reaffirms-fiscal-2027-guidance-and-announces-2027-capital-plan-800498610.html
-- 🆕 2026-12-09 · Global News Canada · Quebec legislature speaker left $6.9M in unpaid bills at housing co-op · https://globalnews.ca/news/12186040/quebec-legislature-speaker-bill/
-- 🆕 2026-12-09 · Google News: emergency management Canada · Inuit leaders meet with Carney, premiers - Winnipeg Free Press · https://www.winnipegfreepress.com/briefings/inuit-leaders-meet-with-carney-premiers
 
 ## Fire service
 - 🆕 2026-12-09 · Firehouse · The Firefighters Baseball Team Bolsters Pitching Staff in Banana Ball Draft · https://www.firehouse.com/careers-education/article/55423996/the-firefighters-baseball-team-bolsters-pitching-staff-in-banana-ball-draft
@@ -30,30 +30,30 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-09 · Firehouse · Muscatine, IA, Fire Chief Concerned About AI Photo of Apartment Fire on Social Media · https://www.firehouse.com/technology/artificial-intelligence/video/55424055/muscatine-ia-fire-chief-and-mayor-disgusted-by-ai-photo-of-apartment-fire-circulating
 - 🆕 2026-12-09 · IAFC (via Google News) · DEPUTY FIRE CHIEF - FIRE MARSHAL in Lake Havasu City, AZ - IAFC Career Center · https://careers.iafc.org/job/deputy-fire-chief-fire-marshal-lake-havasu-city-az-ea015fbbdbe8d9bfc0c471e593df51e1b
 - 🆕 2026-12-09 · IAFC (via Google News) · Assistant Fire Chief in Mont Belvieu, TX - IAFC Career Center · https://careers.iafc.org/job/assistant-fire-chief-mont-belvieu-tx-07b5710b4bd77f0a7f2e8e8d7af9ec65b
-- 🆕 2026-12-09 · IAFC (via Google News) · Fire Protection Consultant Jobs in Washington (Found 1 Job) - IAFC Career Center · https://careers.iafc.org/q-fire-protection-consultant-l-washington-jobs.html
+- 🆕 2026-12-09 · IAFC (via Google News) · Fire Marshal in Highland, CA - IAFC Career Center · https://careers.iafc.org/job/fire-marshal-highland-ca-68f062bb587e608e8a072135b6f57ec7b
 
 ## Other fire departments
 - 🆕 2026-12-09 · Google News: big international fire services · Nearly 80 Firefighters Respond to Basement Fire in Upper West Side Building: VIDEO - iLovetheUpperWestSide.com · https://www.ilovetheupperwestside.com/nearly-80-firefighters-respond-to-basement-fire-in-upper-west-side-building-video/
+- 🆕 2026-12-09 · Google News: Canadian fire departments · Hellertown Adopts 2027 Budget, Approves Fire Agreement - Saucon Source · https://sauconsource.com/2026/12/09/hellertown-adopts-2027-budget-approves-fire-agreement/
 - 🆕 2026-12-09 · Fire Engineering · Live Fire Training: Safety, NFPA 1403 and Realistic Fireground Experience · https://www.fireengineering.com/firefighter-training/key-hangout-live-fire-training-safety-nfpa-1403-and-realistic-fireground-experience/
 - 🆕 2026-12-09 · Fire Engineering · Using a 2½-Gallon Water Can for Fire Suppression · https://www.fireengineering.com/firefighter-training/training-minutes/using-a-2-and-a-half-gallon-water-can-for-fire-suppression/
 - 🆕 2026-12-09 · Google News: big international fire services · 2-Alarm Fire Erupts In UWS Basement, FDNY Says - Patch · https://patch.com/new-york/upper-west-side-nyc/2-alarm-fire-erupts-uws-basement-fdny-says
 - 🆕 2026-12-09 · Google News: Canadian fire departments · Martensville approves 2027 budget, raising property taxes 4.13 per cent - 650 CKOM · https://www.ckom.com/2026/12/09/martensville-approves-2027-budget-raising-property-taxes-4-13-per-cent/
 - 🆕 2026-12-09 · Google News: Canadian fire departments · Nanaimo Committee Votes Against Recommending 2027 Firefighter Hiring - Wisevoter · https://wisevoter.com/world/ca/bc/nanaimo/2026/12/09/nanaimo-committee-votes-against-2027-firefighter-hiring
-- 🆕 2026-12-09 · Google News: Canadian fire departments · Goose Creek Fire Department adopts four-platoon staffing model - WCBD News 2 · https://www.counton2.com/news/local-news/berkeley-county-news/goose-creek-fire-department-adopts-four-platoon-staffing-model/
 - 🆕 2026-12-09 · Fire Engineering · Fire Destroys 130-Year-Old Landmark MA Church · https://www.fireengineering.com/firefighting/fire-destroys-130-year-old-landmark-ma-church/
 - 🆕 2026-12-09 · Google News: big international fire services · FBU calls for more funding for London Fire Brigade - International Fire & Safety Journal · https://internationalfireandsafetyjournal.com/fbu-fund-london-fire-brigade/
 
 ## Labour, public policy and finance
+- 🆕 2026-12-10 · Google News: firefighter and paramedic bargaining · BHP Signs 36-Month Labor Deal With Supervisors' Union at Chile's Spence Copper Mine - Wisevoter · https://wisevoter.com/world/2026/12/10/bhp-labor-deal-spence-copper-mine-chile
+- 🆕 2026-12-09 · Google News: Toronto budget and finance · Toronto city council set to vote on 3 new revenue tools in face of $1.1B budget hole - CBC · https://www.cbc.ca/news/canada/toronto/chow-revenue-shortfall-toronto-funding-ontario-9.7454029
+- 🆕 2026-12-09 · Google News: firefighter and paramedic bargaining · Roanoke Council to Hear Firefighters' Collective Bargaining Ordinance on Dec. 21 - Wisevoter · https://wisevoter.com/world/us/va/roanoke/2026/12/09/roanoke-council-hearing-firefighters-bargaining-ordinance
+- 🆕 2026-12-09 · Google News: firefighter and paramedic bargaining · Oprah Winfrey's Net Worth Estimated at $3.4 Billion by Forbes - Wisevoter · https://wisevoter.com/world/us/2026/12/09/oprah-winfrey-net-worth-forbes-estimate
+- 🆕 2026-12-09 · Canadian HR Reporter (labour items) · Collective agreement: Matthew Equipment (Herc Rentals) · https://www.hrreporter.com/chrr-plus/labour-relations/collective-agreement-matthew-equipment-herc-rentals/395273
+- 🆕 2026-12-09 · Google News: Toronto budget and finance · Edmonton expands derelict property tax beyond residential buildings - CTV News · https://www.ctvnews.ca/edmonton/article/edmonton-expands-derelict-property-tax-beyond-residential-buildings/
 - 🆕 2026-12-09 · Google News: Ontario municipal finance · Water Main Break Closes Southern Half of Colonnade Road Loop in Ottawa - Wisevoter · https://wisevoter.com/world/ca/on/ottawa/2026/12/09/ottawa-colonnade-road-water-main-break
 - 🆕 2026-12-09 · Google News: Ontario municipal finance · Ottawa Council Caps 2027 Property-Tax Increases at 2.5 Per Cent and Cuts Monthly Transit Passes to $95 - Wisevoter · https://wisevoter.com/world/ca/on/ottawa/2026/12/09/ottawa-council-caps-2027-tax-increase-cuts-transit-pass
 - 🆕 2026-12-09 · Google News: Ontario municipal finance · Ottawa Senators Agree to Terms With Forward Jaxon Cover on Three-Year Entry-Level Deal - Wisevoter · https://wisevoter.com/world/ca/on/ottawa/2026/12/09/senators-agree-terms-jaxon-cover
 - 🆕 2026-12-09 · Google News: Toronto budget and finance · New city taxes see Ford and Chow trade threats with city starting down $1.1B shortfall - TorontoToday.ca · https://www.torontotoday.ca/local/city-hall/new-city-taxes-ford-chow-threats-11b-shortfall-13113309
-- 🆕 2026-12-09 · Google News: Toronto budget and finance · Toronto city council to vote on 3 new revenue tools in face of $1.1B budget hole - CBC · https://www.cbc.ca/news/canada/toronto/chow-revenue-shortfall-toronto-funding-ontario-9.7454029
-- 🆕 2026-12-09 · Google News: Canadian public policy and fiscal · Canadian Council of Imams Hosts 8th Annual Dinner in Mississauga, Rallying Support for Religious Leadership - www.iqra.ca · https://www.iqra.ca/2026/canadian-council-of-imams-hosts-8th-annual-dinner-in-mississauga-rallying-support-for-religious-leadership/
-- 🆕 2026-12-09 · Google News: Toronto budget and finance · Doug Ford threatens to send auditors to Toronto as Olivia Chow demands the province pay its bills - Toronto Star · https://www.thestar.com/news/gta/doug-ford-threatens-to-step-in-as-olivia-chow-demands-cash-for-toronto-they-need-to-get-their-house-in-order/article_9db05a55-e63e-4278-b0f0-fefe290f97f1.html
-- 🆕 2026-12-09 · Google News: Canadian public policy and fiscal · Canada's foreign influence registry: Here's what you need to know - Juno News · https://www.junonews.com/p/canadas-foreign-influence-registry
-- 🆕 2026-12-09 · Google News: Canadian public policy and fiscal · Canada’s Proposed AI Safety Law Won’t Make Police Reporting Mandatory - ProPakistani · https://propakistani.pk/2026/12/09/canadas-proposed-ai-safety-law-wont-make-police-reporting-mandatory/
-- 🆕 2026-12-09 · Google News: firefighter and paramedic bargaining · Firefighters hold first-ever confidence vote on leadership of chief in Mississauga - insauga.com · https://www.insauga.com/firefighters-hold-first-ever-confidence-vote-on-leadership-of-chief-in-mississauga/
 
 ## Insurance and finance
 - 🆕 2026-12-09 · Artemis (cat bonds) · Insurers urged to use soft market to future-proof against SCS volatility: Demex’s Coleman · https://www.artemis.bm/news/insurers-urged-to-use-soft-market-to-future-proof-against-scs-volatility-demexs-coleman/?utm_source=rss&utm_medium=rss&utm_campaign=insurers-urged-to-use-soft-market-to-future-proof-against-scs-volatility-demexs-coleman
@@ -62,16 +62,16 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 2026-12-08 · Canadian Underwriter (via Google News) · Immigration department says personal data of about 18,000 people hit by cyberattack - Canadian Underwriter · https://canadianunderwriter.ca/news/risk/immigration-department-says-personal-data-of-about-18000-people-hit-by-cyberattack/
 
 ## Policy, technology and communications
+- 🆕 2026-12-09 · Google News: drones and RPAS in public safety · Sevierville Police launch drone program to boost emergency response speed - WBIR · https://www.wbir.com/article/news/community/sevierville-police-launch-drone-program-boost-emergency-response-speed/51-c11c4c21-73ed-42f3-b7e5-cac63e65b6cc
+- 🆕 2026-12-09 · Google News: public alerting · Hempfield School District Gives Staff Emergency Alert Badges That Summon Help Faster - Wisevoter · https://wisevoter.com/world/us/pa/2026/12/09/hempfield-school-district-emergency-alert-badges
+- 🆕 2026-12-09 · Google News: NG9-1-1 and situational awareness · AI-Powered Detection, Classification & Threat Tracking for Maritime Defense & Security - Unmanned Systems Technology · https://www.unmannedsystemstechnology.com/2026/12/ai-powered-detection-classification-threat-tracking-for-maritime-defense-security/
+- 🆕 2026-12-09 · Google News: drones and RPAS in public safety · UPMV K9 Corps Joins Pasig Drone Search and Rescue Training - https://jamonline.ph/ · https://jamonline.ph/tech-news/upmv-k9-corps-pasig-drone-search-rescue-training/
+- 🆕 2026-12-09 · Google News: emergency tech and AI · 'Surreal' moment for firefighters to meet King - BBC · https://www.bbc.com/news/articles/c63rg2gy8gllo
 - 🆕 2026-12-09 · Google News: public safety communications · City Council Celebrates Excellence, Service and Lasting Legacies - City of Lawton, OK (.gov) · https://www.lawtonok.gov/CivicAlerts.aspx?AID=304
 - 🆕 2026-12-09 · Google News: drones and RPAS in public safety · Weber State Researchers Win $1 Million Grant for AI Search-and-Rescue Drone Project - Wisevoter · https://wisevoter.com/world/us/ut/2026/12/09/weber-state-ai-search-rescue-drone-grant
 - 🆕 2026-12-09 · Google News: emergency dispatch operations · Garfield County 911 dispatch center eyes radio upgrades, pay raises in 2027 - Post Independent · https://www.postindependent.com/news/garfield-county-911-dispatch-center-eyes-radio-upgrades-pay-raises-in-2027/
 - 🆕 2026-12-09 · Google News: emergency tech and AI · San Diego Firefighters Donate $5,000 to Replace Stolen Defibrillators for Scripps Ranch Little League - Wisevoter · https://wisevoter.com/world/us/ca/san-diego/2026/12/09/san-diego-firefighters-donate-little-league-defibrillators
 - 🆕 2026-12-09 · Google News: GIS and remote sensing in emergencies · How flooding swelled the St. Johns River, according to NASA satellite imagery - WKMG · https://www.clickorlando.com/news/local/2026/12/09/how-flooding-swelled-the-st-johns-river-according-to-nasa-satellite-imagery/
-- 🆕 2026-12-09 · Google News: emergency tech and AI · Texas A&M System Demonstrates Autonomous wildfire-fighting Technology for more than 200 firefighters and partners - Texas A&M University System · https://tamus.edu/news/2026/12/09/texas-am-system-demonstrates-autonomous-wildfire-fighting-technology-for-more-than-200-firefighters-and-partners/
-- 🆕 2026-12-09 · Google News: GIS and remote sensing in emergencies · To prepare for future wildfires, researchers want to map past burn patterns | Newswise - Newswise · https://www.newswise.com/articles/to-prepare-for-future-wildfires-researchers-want-to-map-past-burn-patterns
-- 🆕 2026-12-09 · Google News: public alerting · Harvard evacuates Lamont Library after bomb threat in Cambridge, Massachusetts - cedarnews.net · https://cedarnews.net/newstasks/1260665/harvard-evacuates-lamont-library-after-bomb-threat-in-cambridge-massachusetts/
-- 🆕 2026-12-09 · Google News: drones and RPAS in public safety · Drone video shows metro Atlanta building destroyed in fire started intentionally - WSB-TV · https://www.wsbtv.com/news/local/fayette-county/drone-video-shows-metro-atlanta-building-destroyed-fire-started-intentionally/Q3WKTIIC5JGBJGZ2KFQMT56DUA/
-- 🆕 2026-12-09 · Google News: emergency tech and AI · San Francisco Hazmat Response at 500 Folsom St. Prompts Street Closures - Wisevoter · https://wisevoter.com/world/us/ca/san-francisco/2026/12/09/san-francisco-hazmat-response-500-folsom
 
 ## Agencies and research centres
 - 🆕 2026-12-09 · GDACS orange and red alerts · Green earthquake (Magnitude 5.1M, Depth:101.723km) in Papua New Guinea 09/12/2026 21:41 UTC, 240 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581875

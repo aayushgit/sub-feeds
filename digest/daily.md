@@ -1,4 +1,4 @@
-# Daily feed digest · generated 2026-12-11 00:20 UTC
+# Daily feed digest · generated 2026-12-11 02:54 UTC
 Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first seen in the last 24 hours, so not in yesterday's digest); unread items come first in each section. Open the link before relying on any detail.
 
 ## Government
@@ -8,6 +8,7 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 2026-12-09 · CRTC · Canadian Digital Regulators Forum advances shared priorities to better serve Canadians · https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html
 
 ## News
+- 🆕 2026-12-10 · Google News: lithium-ion fire Canada · Holiday home destroyed in battery fire - Yahoo · https://www.yahoo.com/news/videos/holiday-home-destroyed-battery-fire-231932860.html
 - 🆕 2026-12-10 · Canadian Press via Newswire (Canada) · Trulieve Applauds Trump Administration for Updating FinCEN Guidance · https://www.newswire.ca/news-releases/trulieve-applauds-trump-administration-for-updating-fincen-guidance-812367412.html
 - 🆕 2026-12-10 · Google News: wildfire flood Canada · Atmospheric river pelts Vancouver Island, forcing evacuation of campground - CFJC Today Kamloops · https://cfjctoday.com/2026/12/10/flood-and-rain-warnings-expand-as-atmospheric-river-lashes-southern-b-c/
 - 🆕 2026-12-10 · Google News: wildfire flood Canada · Atmospheric river pelts Vancouver Island, forcing evacuation of campground - Yahoo News Canada · https://ca.news.yahoo.com/flood-rain-warnings-expand-atmospheric-180605017.html
@@ -15,42 +16,41 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-10 · Canadian Press via Newswire (Canada) · Enghouse Q4 2026 Earnings Release and Conference Call · https://www.newswire.ca/news-releases/enghouse-q4-2026-earnings-release-and-conference-call-880888605.html
 - 🆕 2026-12-10 · Canadian Press via Newswire (Canada) · VALITIC™ Surpasses 5 Million Units Sold, Reaching More Than 2 Million Consumers · https://www.newswire.ca/news-releases/valitic-tm-surpasses-5-million-units-sold-reaching-more-than-2-million-consumers-805843252.html
 - 🆕 2026-12-10 · Google News: emergency management Canada · Construction on St. Albert Place complete - CTV News · https://www.ctvnews.ca/edmonton/article/construction-on-st-albert-place-complete/
+- 🆕 2026-12-10 · Google News: 9-1-1 Canada · 9-1-1 Returns January 7, 2027: What to Expect After the Shocking Athena Cliffhanger - Yahoo · https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/9-1-1-returns-january-213000425.html
 - 🆕 2026-12-10 · Google News: lithium-ion fire Canada · Pomona E-Bike Battery Fire Causes Explosion at Home With No Injuries - Wisevoter · https://wisevoter.com/world/us/ca/pomona/2026/12/10/pomona-e-bike-battery-fire-home-explosion
-- 🆕 2026-12-10 · Google News: lithium-ion fire Canada · Safety warnings about lithium ion batteries - Modern Ghana · https://www.modernghana.com/videonews/abc/1/769642
-- 🆕 2026-12-10 · Google News: lithium-ion fire Canada · Over 101,000 Halo Lipstick Power Banks recalled due to fire hazard. Find out if yours is affected. - Facebook · https://www.facebook.com/Boston25News/photos/over-101000-halo-lipstick-power-banks-recalled-due-to-fire-hazard-find-out-if-yo/1667339042094422/
 
 ## Fire service
+- 🆕 2026-12-11 · Firehouse · Job Posting: Division Chief of Emergency Response - Meridian, ID · https://www.firehouse.com/careers-education/jobs/article/55424540/job-posting-division-chief-of-emergency-response-meridian-id
 - 🆕 2026-12-10 · Firehouse · Memphis, TN, Cops Ordered to Ticket Firefighters in Crashes Regardless of Fault · https://www.firehouse.com/apparatus/video/55424399/memphis-tn-cops-ordered-to-ticket-firefighters-in-crashes-regardless-of-fault
 - 🆕 2026-12-10 · Firehouse · Infant Rescued by Firefighters from Burning Car Sandwiched Between Semis on Interstate near Justice, IL · https://www.firehouse.com/rescue/vehicle-extrication/video/55424350/infant-rescued-by-firefighters-from-burning-car-sandwiched-between-semis-on-interstate-near-justice-il
-- 🆕 2026-12-10 · Firehouse · Norwich, CT, Residents Protest Court Ruling Against Volunteer Fire Departments · https://www.firehouse.com/careers-education/video/55424338/norwich-ct-residents-protest-court-ruling-against-volunteer-fire-departments
 - 🆕 2026-12-09 · IAFC (via Google News) · Amazon Business Savings for First Responders - The International Association of Fire Chiefs · https://www.iafc.org/resource/iafc-member-amazon-business-prime-account/
 - 🆕 2026-12-09 · Canadian Firefighter magazine · Alberta partners with University of Regina to offer free online mental health therapy for firefighters and first responders · https://www.cdnfirefighter.com/alberta-partners-with-university-of-regina-to-offer-free-online-mental-health-therapy-for-firefighters-and-first-responders/
-- 🆕 2026-12-09 · IAFC (via Google News) · Fire Marshal in Highland, CA - IAFC Career Center · https://careers.iafc.org/job/fire-marshal-highland-ca-68f062bb587e608e8a072135b6f57ec7b
 - 2026-12-09 · Canadian Firefighter magazine · Job well Dunn: Ontario firefighter claims 2:14 world record in Las Vegas · https://www.cdnfirefighter.com/job-well-dunn-ontario-firefighter-claims-214-world-record-in-las-vegas/
 - 2026-12-09 · IAFC (via Google News) · DEPUTY FIRE CHIEF - FIRE MARSHAL in Lake Havasu City, AZ - IAFC Career Center · https://careers.iafc.org/job/deputy-fire-chief-fire-marshal-lake-havasu-city-az-ea015fbbdbe8d9bfc0c471e593df51e1b
+- 2026-12-09 · IAFC (via Google News) · Assistant Fire Chief in Mont Belvieu, TX - IAFC Career Center · https://careers.iafc.org/job/assistant-fire-chief-mont-belvieu-tx-07b5710b4bd77f0a7f2e8e8d7af9ec65b
 
 ## Other fire departments
+- 🆕 2026-12-11 · Google News: big international fire services · FDNY heroes recount Brooklyn building collapse rescue - ABC7 New York · https://abc7ny.com/videoClip/20144118/
+- 🆕 2026-12-11 · Google News: Canadian fire departments · Bus Shelter in Steveston Destroyed by Fire Early Thursday Morning - Wisevoter · https://wisevoter.com/world/ca/bc/richmond/2026/12/11/steveston-bus-shelter-fire-chatham-street
 - 🆕 2026-12-10 · Google News: big international fire services · 3 hurt as fire forces second evacuation at former Pfizer building in NYC - WSYX · https://abc6onyourside.com/news/nation-world/3-hurt-as-fire-forces-second-evacuation-at-former-pfizer-building-in-nyc-new-york-city-midtown-manhattan-construction-workers-evacuated-injuries-treatment-hospitals-fire-department-of-new-york-fdny-nypd
 - 🆕 2026-12-10 · Google News: big international fire services · Blaze forces Pfizer building evacuation less than 3 months after fire safety violation - Gothamist · https://gothamist.com/news/construction-workers-evacuated-from-old-pfizer-building-that-nearly-collapsed-in-july
 - 🆕 2026-12-10 · Fire Engineering · Report: Netherlands Hydrogen Pipeline Fire May Have Been Started Deliberately · https://www.fireengineering.com/fire-safety/report-netherlands-hydrogen-pipeline-fire-may-have-been-started-deliberately/
 - 🆕 2026-12-10 · Fire Engineering · Boss: An Alternative View · https://www.fireengineering.com/firefighting/fire-leadership/fire-service-boss-an-alternative-view/
 - 🆕 2026-12-10 · Google News: Canadian fire departments · SAFER grants remain vital amid fire fighter staffing gaps - IAFF · https://www.iaff.org/news/safer-grants-remain-vital-amid-fire-fighter-staffing-gaps/
-- 🆕 2026-12-10 · Google News: big international fire services · FDNY Mounts “Warning” Campaign Against Unregulated Lithium-Ion Batteries - www.chelseanewsny.com · https://www.chelseanewsny.com/news/fdny-mounts-warning-campaign-against-unregulated-lithium-ion-batteries-LF6465782
 - 🆕 2026-12-10 · Google News: Canadian fire departments · Ramara OKs $1.1M to purchase new fire tanker - OrilliaMatters.com · https://www.orilliamatters.com/local-news/ramara-oks-11m-to-purchase-new-fire-tanker-13113014
-- 🆕 2026-12-10 · Google News: Canadian fire departments · Amendment 3 puts PBSO, Fire Rescue at risk of roughly $200 million cut - Yahoo · https://www.yahoo.com/news/us/articles/amendment-3-puts-pbso-fire-161829773.html
 - 🆕 2026-12-10 · Fire Engineering · Huge San Jose (CA) Warehouse Fire Began in Cabinet Store · https://www.fireengineering.com/firefighting/huge-san-jose-ca-warehouse-fire-began-in-cabinet-store/
 
 ## Labour, public policy and finance
+- 🆕 2026-12-11 · Google News: Ontario public-sector labour · Union accuses Amazon of 'intimidation' of workers in legal filing - Village Report · https://www.villagereport.ca/village-picks/union-accuses-amazon-intimidation-toronto-workers-legal-filing-13119790
+- 🆕 2026-12-11 · Google News: Ontario public-sector labour · Sudbury MPP Tables Bill to Declare Mining Awareness Week in Ontario - Wisevoter · https://wisevoter.com/world/ca/on/2026/12/11/ontario-bill-mining-awareness-week
 - 🆕 2026-12-11 · Google News: Ontario public-sector labour · Sudbury MPP pitches annual Mining Awareness Week in Ontario - Sudbury News · https://www.sudbury.com/local-news/sudbury-mpp-pitches-annual-mining-awareness-week-in-ontario-13116526
+- 🆕 2026-12-10 · Google News: Toronto budget and finance · Roads, buses, bike lanes and taxes: Edmonton’s budget debate begins - CTV News · https://www.ctvnews.ca/toronto/edmonton/article/roads-buses-bike-lanes-and-taxes-edmontons-budget-debate-begins/
 - 🆕 2026-12-10 · Google News: Canadian public policy and fiscal · Northern Park Warden Detachments Will Stay Open as Ottawa Drops Yellowknife Law Enforcement Plan - Wisevoter · https://wisevoter.com/world/ca/2026/12/10/northern-park-warden-detachments-remain-open
 - 🆕 2026-12-10 · Google News: Toronto budget and finance · Mississauga approves some user fee increases as mayor looks to keep property tax freeze promise - CBC · https://www.cbc.ca/news/canada/toronto/mississauga-mayor-alvin-tedjo-seeking-deeper-provincial-ties-as-budget-talks-continue-9.7455943
+- 🆕 2026-12-10 · Google News: Toronto budget and finance · 'Everything's on the table,' Mississauga mayor says of possible service cuts as he meets with Ford - CBC · https://www.cbc.ca/news/canada/toronto/mississauga-mayor-alvin-tedjo-seeking-deeper-provincial-ties-as-budget-talks-continue-9.7455943
 - 🆕 2026-12-10 · Google News: firefighter and paramedic bargaining · Conroe Council Orders May 1 Election on Firefighter Collective Bargaining Rights - Wisevoter · https://wisevoter.com/world/us/tx/conroe/2026/12/10/conroe-firefighter-collective-bargaining-election
 - 🆕 2026-12-10 · Google News: Canadian public policy and fiscal · Canadian Credit Union Association Appoints Sasha Krstic as New President and CEO - FF News · https://ffnews.com/news/canadian-credit-union-association-announces-appointment-of-sasha-krstic-as-presi-73ae1d84
 - 🆕 2026-12-10 · Google News: firefighter and paramedic bargaining · Conroe voters to decide if city firefighters should have collective bargaining rights in May special election - Community Impact · https://communityimpact.com/conroe-montgomery/government/conroe-voters-to-decide-if-city-firefighters-should-have-collective-bargaining-rights-in-may-special-election/
-- 🆕 2026-12-10 · Google News: Canadian public policy and fiscal · New Canadian digital news outlet founded by veteran journalists to launch in 2027 - CityNews Toronto · https://toronto.citynews.ca/2026/12/10/new-canadian-digital-news-outlet-founded-by-veteran-journalists-to-launch-in-2027/
-- 🆕 2026-12-10 · Google News: Toronto budget and finance · Toronto council approves new $150M parking levy, hotel tax hike despite Doug Ford warnings - Toronto Star · https://www.thestar.com/news/gta/toronto-council-approves-new-150m-parking-levy-hotel-tax-hike-despite-doug-ford-warnings/article_598bc2e0-a402-4545-a600-9701960962fd.html
-- 🆕 2026-12-10 · Google News: firefighter and paramedic bargaining · Second tentative agreement for 3,500 paramedics with CSN - CityNews Montreal · https://montreal.citynews.ca/2026/12/10/second-tentative-agreement-paramedics-csn/
-- 🆕 2026-12-10 · Google News: Ontario municipal finance · United Airlines to Launch Non-Stop Ottawa-Denver Flight in Spring 2027 - Wisevoter · https://wisevoter.com/world/ca/on/ottawa/2026/12/10/united-airlines-ottawa-denver-flight-2027
 
 ## Insurance and finance
 - 🆕 2026-12-10 · Canadian Underwriter (via Google News) · Flood relief decision remains unclear as province denies other municipalities - Canadian Underwriter · https://canadianunderwriter.ca/news/claims/flood-relief-decision-remains-unclear-as-province-denies-other-municipalities/
@@ -59,25 +59,25 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-10 · Artemis (cat bonds) · Attachment discipline, third-party capital key to protecting 2027 reinsurer profits: Morningstar DBRS · https://www.artemis.bm/news/attachment-discipline-third-party-capital-key-to-protecting-2027-reinsurer-profits-morningstar-dbrs/?utm_source=rss&utm_medium=rss&utm_campaign=attachment-discipline-third-party-capital-key-to-protecting-2027-reinsurer-profits-morningstar-dbrs
 
 ## Policy, technology and communications
+- 🆕 2026-12-11 · Google News: public alerting · SODO gas leak secured after emergency alert reaches wider audience than intended - MyNorthwest.com · https://mynorthwest.com/local/ruptured-gas-leak-in-sodo/4310679
+- 🆕 2026-12-11 · Google News: public safety communications · Louisiana wins $5M grant to boost school emergency readiness - American Press · https://americanpress.com/2026/12/10/louisiana-wins-5m-grant-to-boost-school-emergency-readiness/
+- 🆕 2026-12-11 · Google News: incident command and IMS · Navajo Nation Conducts Flood Damage Assessments; Residents Urged to Contact Emergency Operations Center - Native News Online · https://nativenewsonline.net/sovereignty/navajo-nation-conducts-flood-damage-assessments-residents-urged-to-contact-emergency-operations-center/
+- 🆕 2026-12-11 · Google News: GIS and remote sensing in emergencies · Bengaluru Flood Vulnerability Mapped Across 500 Locations - Urban Acres · https://urbanacres.in/bengalurus-concrete-expansio-uabcaa5699f22e7672/
 - 🆕 2026-12-11 · Google News: public alerting · UMass Amherst campus returns to normal after emergency alert confusion - MassLive.com · https://www.masslive.com/westernmass/2026/12/umass-amherst-campus-returns-to-normal-after-emergency-alert-confusion.html
 - 🆕 2026-12-10 · Google News: emergency tech and AI · Convicted killer on probation pulled gun on Phoenix firefighters during wild road rage confrontation, cops say - FOX 10 Phoenix · https://www.fox10phoenix.com/news/convicted-killer-probation-pulled-gun-phoenix-firefighters-during-wild-road-rage-confrontation-cops-say
 - 🆕 2026-12-10 · Google News: GIS and remote sensing in emergencies · Taylor Geospatial Releases Fields of The World 2nd Edition Mapping 1.8 Billion Farm Fields - Wisevoter · https://wisevoter.com/world/2026/12/10/taylor-geospatial-fields-of-the-world-2nd-edition
 - 🆕 2026-12-10 · Google News: NG9-1-1 and situational awareness · North Bay police get $500K for Next Generation 911 upgrade - CTV News · https://www.ctvnews.ca/northern-ontario/video/2026/12/10/north-bay-police-get-500k-for-next-generation-911-upgrade/
 - 🆕 2026-12-10 · Google News: incident command and IMS · Alachua County Fire Rescue Headquarters and Emergency Operations Center Ribbon Cutting - Alachua County Today - · https://alachuacountytoday.com/alachua-county-fire-rescue-headquarters-and-emergency-operations-center-ribbon-cutting/
-- 🆕 2026-12-10 · Google News: NG9-1-1 and situational awareness · City Council to consider grant application for 911 upgrades - My Prince George Now · https://www.myprincegeorgenow.com/257027/news/municipal-news/city-of-prince-george/city-council-to-consider-grant-application-for-911-upgrades/
-- 🆕 2026-12-10 · Google News: public safety communications · Jasper County emergency communications center earns triple accreditation - KOAM News Now · https://www.koamnewsnow.com/news/health/jasper-county-emergency-communications-center-earns-triple-accreditation/article_a412cb78-affb-4c86-8a5c-65d16e9dda47.html
-- 🆕 2026-12-10 · Google News: emergency dispatch operations · Sweetwater County dispatch center to use AI voice assistant for non-emergency calls - News Letter Journal · https://newslj.com/sweetwater-county-dispatch-center-use-ai-voice-assistant-non-emergency-calls
-- 🆕 2026-12-10 · Google News: emergency dispatch operations · Fairhaven police prepare to eliminate overnight dispatcher desk - coastalabc.com · https://coastalabc.com/news/local/fairhaven-police-prepare-to-eliminate-overnight-dispatcher-desk-overnight-supervisors-patrol-officers-residents-funding-outsource-december-10-2026
-- 🆕 2026-12-10 · Google News: GIS and remote sensing in emergencies · Germany’s digital twin to get GeoAI research boost - Spatial Source · https://www.spatialsource.com.au/germanys-digital-twin-to-get-geoai-research-boost/
+- 🆕 2026-12-10 · Google News: emergency tech and AI · ‘It’s classic fire weather’: With the firefighters in Canterbury - Stuff · https://www.stuff.co.nz/nz-news/361069964/its-classic-fire-weather-firefighters-canterbury
 
 ## Agencies and research centres
+- 🆕 2026-12-11 · GDACS orange and red alerts · Green earthquake (Magnitude 4.5M, Depth:10km) in Russia 11/12/2026 01:44 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582102
 - 🆕 2026-12-10 · GDACS orange and red alerts · Green earthquake (Magnitude 4.6M, Depth:10km) in Venezuela 10/12/2026 21:21 UTC, 5.6 million in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582046
 - 🆕 2026-12-10 · GDACS orange and red alerts · Green earthquake (Magnitude 4.7M, Depth:10km) in China 10/12/2026 18:01 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582008
-- 🆕 2026-12-10 · GDACS orange and red alerts · Green earthquake (Magnitude 4.7M, Depth:192.303km) in Argentina 10/12/2026 16:56 UTC, 10 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581995
 - 🆕 2026-12-10 · PreventionWeb · One earthquake can trigger another thousands of miles away. Now we may know why · https://www.preventionweb.net/news/one-earthquake-can-trigger-another-thousands-miles-away-now-we-may-know-why
+- 🆕 2026-12-10 · Copernicus Emergency Management (via Google News) · Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels - Copernicus Climate Change Service · https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels
 - 🆕 2026-12-09 · NFPA (via Google News) · GTA VI’s Bright Green Fire Trucks Are Based on the Real Thing - National Fire Protection Association (NFPA) · https://www.nfpa.org/en/news-blogs-and-articles/nfpa-journal/2026/12/10/gta-vi-green-fire-trucks
 - 🆕 2026-12-09 · PreventionWeb · Jaipur Heat Action Plan · https://www.preventionweb.net/publication/policies-and-plans/jaipur-heat-action-plan
 - 🆕 2026-12-09 · PreventionWeb · Britain's lost rainforests could dramatically reduce flooding · https://www.preventionweb.net/news/britains-lost-rainforests-could-dramatically-reduce-flooding
 - 2026-12-09 · Natural Hazards Center · The Marshall Fire at 5 · https://hazards.colorado.edu/uncategorized/the-marshall-fire-at-5
 - 2026-12-09 · Natural Hazards Center · I Always Leave Feeling Energized and Better Informed · https://hazards.colorado.edu/workshop-impact-story/john-cross
-- 2026-12-09 · Natural Hazards Center · One Conversation Fundamentally Changed My Approach · https://hazards.colorado.edu/workshop-impact-story/louise-comfort

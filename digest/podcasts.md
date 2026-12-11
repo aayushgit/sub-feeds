@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-11 00:20 UTC
+# Podcast episodes · generated 2026-12-11 02:54 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-10 · Power & Politics (CBC) · 45 min · Carney enters Canada into the foreign spy business · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_CBCPOWERANDPOLITICS_P/media/cbcpowerandpolitics/cbcpowerandpolitics-KkU3U5yI-20261210.mp3 — The federal government announced the creation of Canada's first-ever foreign intelligence service. Power & Politics spea

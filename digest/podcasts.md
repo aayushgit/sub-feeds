@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-12 00:37 UTC
+# Podcast episodes · generated 2026-12-12 02:52 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-11 · Power & Politics (CBC) · 22 min · Reporter Roundtable: Byelection losses raise questions for Poilievre and Carney · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_CBCPOWERANDPOLITICS_P/media/cbcpowerandpolitics/cbcpowerandpolitics-QPf6ILp1-20261211.mp3 — Monday's byelections delivered a blow to Conservative Party Leader Pierre Poilievre and issued a warning to Prime Minist

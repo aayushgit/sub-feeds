@@ -1,4 +1,4 @@
-# Daily feed digest · generated 2026-12-12 00:37 UTC
+# Daily feed digest · generated 2026-12-12 02:52 UTC
 Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first seen in the last 24 hours, so not in yesterday's digest); unread items come first in each section. Open the link before relying on any detail.
 
 ## Government
@@ -6,14 +6,14 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 2026-12-10 · Ontario Newsroom · Government Delivering on Plan to Strengthen and Protect Ontario · https://news.ontario.ca/en/release/1008388/government_delivering_on_plan_to_strengthen_and_protect_ontario
 
 ## News
+- 🆕 2026-12-12 · Google News: wildfire flood Canada · PM Modi praises Sikh community’s aid to wildfire victims in Canada - The News Mill · https://thenewsmill.com/2026/12/pm-modi-praises-sikh-communitys-aid-to-wildfire-victims-in-canada/
 - 🆕 2026-12-12 · Canadian Press via Newswire (Canada) · infinitii ai extends warrants and convertible debenture · https://www.newswire.ca/news-releases/infinitii-ai-extends-warrants-and-convertible-debenture-807324913.html
 - 🆕 2026-12-11 · Google News: wildfire flood Canada · U.S. property owners will pay $3.52M for role in major wildfire that threatened Osoyoos - Castanet · https://www.castanet.net/news/Oliver-Osoyoos/640901/U-S-property-owners-will-pay-3-52M-for-role-in-major-wildfire-that-threatened-Osoyoos
+- 🆕 2026-12-11 · Google News: wildfire flood Canada · Some B.C. properties at risk of slope hazards after Pear Lake wildfire: memo - CTV News · https://www.ctvnews.ca/vancouver/article/some-bc-properties-at-risk-of-slope-hazards-after-pear-lake-wildfire-memo/
 - 🆕 2026-12-11 · Google News: lithium-ion fire Canada · U.S. opens tariff probes into imported batteries, storage systems - CTV News · https://www.ctvnews.ca/world/trumps-tariffs/article/us-opens-tariff-probes-into-imported-batteries-storage-systems/
 - 🆕 2026-12-11 · Google News: lithium-ion fire Canada · U.S. opens tariff probes into imported batteries, storage systems - CP24 · https://www.cp24.com/news/world/2026/12/11/us-opens-tariff-probes-into-imported-batteries-storage-systems/
 - 🆕 2026-12-11 · Canadian Press via Newswire (Canada) · WALL FINANCIAL CORPORATION ANNOUNCES Q3 2027 FISCAL RESULTS · https://www.newswire.ca/news-releases/wall-financial-corporation-announces-q3-2027-fiscal-results-877675466.html
-- 🆕 2026-12-11 · Google News: wildfire flood Canada · Weather, flood warning lifted after B.C. coast sees up to 333 millimetres of rain - NanaimoNewsNOW · https://nanaimonewsnow.com/2026/12/11/atmospheric-river-dumps-more-than-300-millimetres-of-rain-on-b-c-coast/
 - 🆕 2026-12-11 · Canadian Press via Newswire (Canada) · Canada and Nova Scotia commit more than $1 Billion to strengthen communities and build for the future · https://www.newswire.ca/news-releases/canada-and-nova-scotia-commit-more-than-1-billion-to-strengthen-communities-and-build-for-the-future-889742422.html
-- 🆕 2026-12-11 · Google News: wildfire flood Canada · U.S. residents to pay $3.5M over wildfire that threatened B.C. community - CTV News · https://www.ctvnews.ca/vancouver/article/us-residents-to-pay-35m-over-wildfire-that-threatened-bc-community/
 - 🆕 2026-12-11 · Google News: lithium-ion fire Canada · 12 Days of Holiday Fire Safety campaign returns with local stories and expert tips - PR Newswire Canada · https://www.newswire.ca/fr/news-releases/12-days-of-holiday-fire-safety-campaign-returns-with-local-stories-and-expert-tips-859241711.html
 - 🆕 2026-12-11 · CTV News Toronto (via Google News) · Indian PM Modi arrives at Pearson ahead of rally at Rogers Centre in Toronto - CTV News · https://www.ctvnews.ca/video/2026/12/11/indian-pm-modi-arrives-at-pearson-ahead-of-rally-at-rogers-centre-in-toronto/
 
@@ -27,27 +27,27 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-10 · IAFC (via Google News) · Sarasota County Government Jobs in Florida (Found 1 Job) - IAFC Career Center · https://careers.iafc.org/e-sarasota-county-government-l-florida-jobs.html
 
 ## Other fire departments
+- 🆕 2026-12-12 · Google News: Canadian fire departments · Regina city council approves 5.82 per cent mill rate hike for 2027 - CBC · https://www.cbc.ca/news/canada/saskatchewan/regina-city-council-approves-2027-budget-5-82-per-cent-mill-rate-hike-9.7458708
 - 🆕 2026-12-12 · Google News: Canadian fire departments · Calgary mayor defends new budget, which includes largest tax hike on record - CBC · https://www.cbc.ca/news/canada/calgary/mayor-budget-tax-reaction-9.7458576
 - 🆕 2026-12-11 · Google News: big international fire services · 9 hurt after fire rips through Bronx apartment building, FDNY says - CBS News · https://www.cbsnews.com/newyork/news/highbridge-bronx-apartment-fire-fdny-nyc/
 - 🆕 2026-12-11 · Google News: big international fire services · Bed-Stuy Fire Truck Collision Injures 11 FDNY Firefighters - Hoodline · https://hoodline.com/2026/12/bed-stuy-fire-truck-crash-injures-11-leaves-one-rig-on-its-side/
 - 🆕 2026-12-11 · Google News: big international fire services · Two FDNY Fire Trucks Collide and Injure 11 in Brooklyn - Limapagi · https://www.limapagi.id/en/fdny-trucks-collide-brooklyn
 - 🆕 2026-12-11 · Google News: Canadian fire departments · St. Petersburg Takes Step Toward New Fee as Amendment 3 Looms - Newsweek · https://www.newsweek.com/st-petersburg-takes-step-toward-new-fee-as-amendment-3-looms-12811179
-- 🆕 2026-12-11 · Google News: Canadian fire departments · ‘The bill comes due one way or another’: Farkas defends double-digit municipal property tax hike - Yahoo News Canada · https://ca.news.yahoo.com/bill-comes-due-one-way-212653914.html
 - 🆕 2026-12-11 · Fire Engineering · Fire Injures Three at NYC High-Rise That Partially Collapsed in July · https://www.fireengineering.com/firefighting/fire-injures-three-at-nyc-high-rise-that-partially-collapsed-in-july/
 - 🆕 2026-12-11 · Fire Engineering · Three Hospitalized After Welding Explosion at TX Apartment Building · https://www.fireengineering.com/firefighting/three-hospitalized-after-welding-explosion-at-tx-apartment-building/
 - 🆕 2026-12-11 · Fire Engineering · The $2 Million Fire Truck Sparks an Antitrust Fight · https://www.fireengineering.com/fire-apparatus/the-2-million-fire-truck-sparks-an-antitrust-fight/
 
 ## Labour, public policy and finance
+- 🆕 2026-12-12 · Google News: Canadian public policy and fiscal · Public Policy Holding Company officer sells $37,860 in stock By Investing.com - Investing.com Canada · https://ca.investing.com/news/stock-market-news/public-policy-holding-company-officer-sells-37860-in-stock-93CH-5010425
+- 🆕 2026-12-12 · Google News: Canadian public policy and fiscal · public policy holding company CEO sells $184,182 in stock By Investing.com - Investing.com Canada · https://ca.investing.com/news/stock-market-news/public-policy-holding-company-ceo-sells-184182-in-stock-93CH-5010424
+- 🆕 2026-12-12 · Google News: Toronto budget and finance · Vancouver police chief welcomes independent budget audit, citing ‘armchair quarterbacking’ - CTV News · https://www.ctvnews.ca/vancouver/article/vancouver-police-chief-welcomes-independent-budget-audit-citing-armchair-quarterbacking/
 - 🆕 2026-12-12 · Google News: Ontario municipal finance · London Budget Gap Grows to 5.4 Per Cent as Mayor Holds Tax Target at 3 Per Cent - Wisevoter · https://wisevoter.com/world/ca/on/london/2026/12/12/london-2027-budget-gap-grows
+- 🆕 2026-12-12 · Google News: Toronto budget and finance · Farkas defends 12.9 per cent property tax hike - CTV News · https://www.ctvnews.ca/calgary/video/2026/12/12/farkas-defends-129-per-cent-property-tax-hike/
+- 🆕 2026-12-11 · Google News: Toronto budget and finance · Why Toronto And Queens Park Are Going To War Over Data Centres - ИФЗ РАН · https://geosirius.ifz.ru/toronto-queens-park-going-war-data-centres
 - 🆕 2026-12-11 · Google News: Ontario municipal finance · Four Arrested in Manotick Alleged Vehicle Theft Case, Including Two Teenagers - Wisevoter · https://wisevoter.com/world/ca/on/ottawa/2026/12/11/four-arrested-manotick-vehicle-theft
-- 🆕 2026-12-11 · Google News: Toronto budget and finance · New spending, cuts to be discussed in city budget debate - CTV News · https://www.ctvnews.ca/edmonton/article/new-spending-cuts-to-be-discussed-in-city-budget-debate/
 - 🆕 2026-12-11 · Google News: Ontario public-sector labour · Unifor Files Labour Complaint Alleging Amazon Changed Policy to Thwart GTA Union Drive - Wisevoter · https://wisevoter.com/world/ca/on/2026/12/11/unifor-complaint-amazon-off-duty-policy
 - 🆕 2026-12-11 · Google News: Ontario municipal finance · Stratford Council Sets 2027 Budget Schedule, With Public Feedback Meeting on January 11 - Wisevoter · https://wisevoter.com/world/ca/on/stratford/2026/12/11/stratford-council-sets-2027-budget-schedule
 - 🆕 2026-12-11 · Google News: firefighter and paramedic bargaining · Threat of paramedic strike in Niagara over as regional politicians ratify 3-year deal - CBC · https://www.cbc.ca/news/canada/hamilton/paramedics-mental-health-wages-niagara-contract-9.7457992
-- 🆕 2026-12-11 · Google News: Toronto budget and finance · Ford government blasts Toronto data centre moratorium, says city is turning away billions in investment - QP Briefing · https://www.qpbriefing.com/news/ford-government-blasts-toronto-data-centre-moratorium-says-city-is-turning-away-billions-in
-- 🆕 2026-12-11 · Google News: Toronto budget and finance · Queen’s Park, Toronto clash over data-centre freeze as budget rift deepens - The Globe and Mail · https://www.theglobeandmail.com/canada/toronto/article-queens-park-toronto-clash-over-data-centre-freeze/
-- 🆕 2026-12-11 · Google News: Canadian public policy and fiscal · Parliamentary Budget Officer Puts 1-in-20 Odds on Alto Rail Costing Over $200 Billion - Wisevoter · https://wisevoter.com/world/ca/2026/12/11/pbo-alto-high-speed-rail-cost-estimate
-- 🆕 2026-12-11 · Google News: Canadian public policy and fiscal · Opinion: Carney’s foreign policy of selective realism risks tacking too far inward - The Globe and Mail · https://www.theglobeandmail.com/opinion/article-carneys-foreign-policy-north-star-selective-realism-risks/
 
 ## Insurance and finance
 - 🆕 2026-12-11 · Artemis (cat bonds) · TD Insurance secures C$200m MMIFS Re 2026-2 per-occurrence catastrophe bond · https://www.artemis.bm/news/td-insurance-secures-c200m-mmifs-re-2026-2-per-occurrence-catastrophe-bond/?utm_source=rss&utm_medium=rss&utm_campaign=td-insurance-secures-c200m-mmifs-re-2026-2-per-occurrence-catastrophe-bond
@@ -56,24 +56,24 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 2026-12-10 · Canadian Underwriter (via Google News) · Flood relief decision remains unclear as province denies other municipalities - Canadian Underwriter · https://canadianunderwriter.ca/news/claims/flood-relief-decision-remains-unclear-as-province-denies-other-municipalities/
 
 ## Policy, technology and communications
+- 🆕 2026-12-12 · Google News: GIS and remote sensing in emergencies · Karnataka remote sensing centre bags two national awards - The New Indian Express · https://www.newindianexpress.com/states/karnataka/2026/Dec/12/karnataka-remote-sensing-centre-bags-two-national-awards
+- 🆕 2026-12-12 · Google News: drones and RPAS in public safety · Logan Fire Department to buy drone with $8,000 Appalachian Power Foundation grant - The Logan Banner · https://www.loganbanner.com/news/logan-fire-department-to-buy-drone-with-8-000-appalachian-power-foundation-grant/article_baa18b3a-3cee-42e4-9044-ac4a4b15b4d5.html
+- 🆕 2026-12-12 · Google News: community risk assessment · Waldorf University renames fire science degree programs - KIMT · https://www.kimt.com/news/waldorf-university-renames-fire-science-degree-programs/article_bbcefc3c-1c44-49cf-a428-e4b733d87c18.html
+- 🆕 2026-12-12 · Google News: incident command and IMS · County and City Leaders to Activate Emergency Operations Center to Address Fentanyl Crisis - www.bernco.gov · https://www.bernco.gov/blog/2026/12/11/county-and-city-leaders-to-activate-emergency-operations-center-to-address-fentanyl-crisis/
+- 🆕 2026-12-12 · Google News: public safety communications · Cassidy Shield - Chief Marketing Officer, RapidSOS - yespress.io · https://yespress.io/cassidy-shield
+- 🆕 2026-12-12 · Google News: incident command and IMS · Peru's Unified Command: Police dismantle 'Tren de Aragua' faction in Pisco - Agencia Andina · https://andina.pe/ingles/noticia-perus-unified-command-police-dismantle-tren-aragua-faction-in-pisco-1103356.aspx
+- 🆕 2026-12-12 · Google News: incident command and IMS · City and County Announce Emergency Operations Center - 96.3 KKOB · https://www.newsradiokkob.com/2026/12/11/city-and-county-announce-emergency-operations-center/
+- 🆕 2026-12-12 · Google News: drones and RPAS in public safety · Palm Desert to Host Two Meetings on Proposed Drone as First Responder Program - MyNewsLA.com · https://mynewsla.com/riverside/2026/12/11/palm-desert-to-host-two-meetings-on-proposed-drone-as-first-responder-program/
+- 🆕 2026-12-12 · Google News: drones and RPAS in public safety · Shreveport Police Expand Drone Program and Invest in Public Safety - Yahoo · https://www.yahoo.com/news/videos/shreveport-police-expand-drone-program-002403304.html
 - 🆕 2026-12-11 · Google News: GIS and remote sensing in emergencies · U-Net and PCA Show Similar Flood Data Reconstruction in Single-Event Test - Bioengineer.org · https://bioengineer.org/u-net-and-pca-show-similar-flood-data-reconstruction-in-single-event-test/
-- 🆕 2026-12-11 · Google News: incident command and IMS · Baltimore tests snow response at Emergency Operations Center | Exclusive - WBAL-TV · https://www.wbaltv.com/article/baltimore-emergency-operations-center-snow-drill/74678965
-- 🆕 2026-12-11 · Google News: GIS and remote sensing in emergencies · Satellite images show Singye flood recovery skipping collapsed dam - 데일리NK · https://www.dailynk.com/english/singye-flood-recovery-wangdang-dam-satellite/
-- 🆕 2026-12-11 · Google News: emergency tech and AI · Should Firefighters Trust ChatGPT With Their Diet? - Firefighter Nation · https://www.firefighternation.com/health-wellness/should-firefighters-trust-chatgpt-with-their-diet/
-- 🆕 2026-12-11 · Google News: GIS and remote sensing in emergencies · Mower among counties honored by Association of Minnesota Cou... - Austin Daily Herald · https://www.austindailyherald.com/news/mower-among-counties-honored-by-association-of-minnesota-counties-4b7a9558/
-- 🆕 2026-12-11 · Google News: public alerting · Saudi Civil Defense issues emergency alert in Riyadh - Operativ Məlumat Mərkəzi · https://operativmm.az/en/post/saudi-civil-defense-issues-emergency-alert-in-riyadh/91760
-- 🆕 2026-12-11 · Google News: public alerting · Saudi Civil Defense issues emergency alert in Riyadh - Anadolu Ajansı · https://www.aa.com.tr/en/middle-east/saudi-civil-defense-issues-emergency-alert-in-riyadh/4156323
-- 🆕 2026-12-11 · Google News: public safety communications · Abdullah bin Zayed, Bahraini Foreign Minister discuss fraternal ties, regional developments by phone - وزارة الخارجية الإماراتية · https://www.mofa.gov.ae/en/MediaHub/News/2026/12/11/bin-zayed-Bahrain
-- 🆕 2026-12-11 · Google News: resilience policy Canada · Morocco Implements Just 1 of 34 Planned Climate Adaptation Measures for Housing Sector - Morocco World News · https://www.moroccoworldnews.com/2026/12/350736/morocco-implements-just-1-of-34-planned-climate-adaptation-measures-for-housing-sector/
-- 🆕 2026-12-11 · Google News: drones and RPAS in public safety · Drone used to locate fire that caused $150K damage to Green Bay home - Green Bay Press-Gazette · https://www.greenbaypressgazette.com/story/news/local/2026/12/11/drone-used-to-locate-fire-that-caused-150k-damage-to-green-bay-home/93189533007/
 
 ## Agencies and research centres
+- 🆕 2026-12-12 · GDACS orange and red alerts · Green earthquake (Magnitude 5M, Depth:35km) in Indonesia 12/12/2026 01:20 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582258
 - 🆕 2026-12-11 · FEMA (via Google News) · FEMA Launches New Option to Buy National Flood Insurance Program Policies Online - FEMA (.gov) · https://www.fema.gov/ht/node/736785
 - 🆕 2026-12-11 · GDACS orange and red alerts · Green earthquake (Magnitude 4.7M, Depth:35km) in Vanuatu 11/12/2026 19:02 UTC, Few people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582230
 - 🆕 2026-12-11 · NFPA (via Google News) · New Standards Development addressing Flammable Gas Safety at Well Pads in the Oil and Gas Industry - National Fire Protection Association (NFPA) · https://www.nfpa.org/for-professionals/codes-and-standards/standards-development/new-projects-and-draft-documents/flammable-gas-safety-at-well-pads-in-oil-and-gas-industry
 - 🆕 2026-12-11 · NFPA (via Google News) · Fire Protection for Advanced Non-Light Water Reactor Electric Generating Plants - National Fire Protection Association (NFPA) · https://www.nfpa.org/for-professionals/codes-and-standards/standards-development/new-projects-and-draft-documents/fire-protection-for-advanced-non-light-water-reactor-electric-generating-plants
 - 🆕 2026-12-11 · GDACS orange and red alerts · Green earthquake (Magnitude 5M, Depth:29.626km) in Off East Coast Of Honshu, Japan 11/12/2026 15:53 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582217
-- 🆕 2026-12-11 · GDACS orange and red alerts · Green earthquake (Magnitude 4.9M, Depth:88.826km) in Indonesia 11/12/2026 16:24 UTC, 90 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582219
 - 🆕 2026-12-11 · PreventionWeb · El Niño, not climate change, driving Melanesia drought · https://www.preventionweb.net/news/el-nino-not-climate-change-driving-melanesia-drought
 - 🆕 2026-12-11 · PreventionWeb · Global land outlook 3rd edition · https://www.preventionweb.net/publication/documents-and-publications/global-land-outlook-3rd-edition
 - 🆕 2026-12-11 · PreventionWeb · A regional policy review of national disaster risk reduction strategies across the Hindu Kush Himalaya · https://www.preventionweb.net/publication/documents-and-publications/regional-policy-review-national-disaster-risk-reduction

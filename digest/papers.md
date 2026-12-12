@@ -1,4 +1,4 @@
-# New papers · generated 2026-12-12 00:37 UTC
+# New papers · generated 2026-12-12 02:52 UTC
 Research first seen in the last ~30 hours (journal feeds, Crossref, OpenAlex, arXiv, Semantic Scholar), most on-topic first. Each line: date · venue · title · link · open-access link if any — start of abstract.
 
 - 2026-12-11 · MDPI Fire · Fire, Vol. 9, Pages 565: Fire and Explosion Risks of Lithium-Ion Batteries: A Bibliometric Analysis of Research Hotspots and Evolution Trends · https://www.mdpi.com/2571-6255/9/12/565 — Lithium-ion batteries (LIBs) have become the dominant electrochemical energy-storage technology underpinning electric mobility, renewable-energy integration and

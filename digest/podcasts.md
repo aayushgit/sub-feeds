@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-12 23:12 UTC
+# Podcast episodes · generated 2026-12-13 01:35 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-12 · Power & Politics (CBC) · 23 min · Weekly Wrap: The NDP gets a lifeline · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_CBCPOWERANDPOLITICS_P/media/cbcpowerandpolitics/cbcpowerandpolitics-BuRRqigq-20261212.mp3 — This was a big week with six byelections – each with implications for the major party leaders. What does a loss in Brant

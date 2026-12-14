@@ -1,4 +1,4 @@
-# New papers · generated 2026-12-13 22:56 UTC
+# New papers · generated 2026-12-14 01:22 UTC
 Research first seen in the last ~30 hours (journal feeds, Crossref, OpenAlex, arXiv, Semantic Scholar), most on-topic first. Each line: date · venue · title · link · open-access link if any — start of abstract.
 
 - 2026-12-13 · IJDRR · Pathways of Flood Preparedness and Response Among Secondary School Students: A Comparative Study of Japan and the Philippines · https://www.sciencedirect.com/science/article/pii/S2212420926006023?dgcid=rss_sd_all — Publication date: December 2026 Source: International Journal of Disaster Risk Reduction, Volume 147 Author(s): Hikari V. Yamamoto-Fukuda, Anh Cao, Kei Yoshimur

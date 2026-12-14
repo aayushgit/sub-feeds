@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-13 22:56 UTC
+# Podcast episodes · generated 2026-12-14 01:22 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-13 · The Climate Question (BBC) · 23 min · The Climate Question Explains: Renewable Energy · http://www.bbc.co.uk/programmes/w3ct99jl — Scientists say renewable energy sources such as solar and wind power are the key to fighting climate change. We run thro

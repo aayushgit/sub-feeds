@@ -1,22 +1,23 @@
-# Daily feed digest · generated 2026-12-15 03:48 UTC
+# Daily feed digest · generated 2026-12-15 07:05 UTC
 Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first seen in the last 24 hours, so not in yesterday's digest); unread items come first in each section. Open the link before relying on any detail.
 
 ## Government
 - 🆕 2026-12-14 · Public Safety Canada · Government of Canada to announce federal measures to strengthen Canada’s cyber security resilience · https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-to-announce-federal-measures-to-strengthen-canadas-cyber-security-resilience.html
 
 ## News
+- 🆕 2026-12-15 · Google News: 9-1-1 Canada · BIESER, Alice May - OrilliaMatters.com · https://www.orilliamatters.com/obituaries/bieser-alice-may-13131656
+- 🆕 2026-12-15 · Google News: Toronto fire · Climate Change Made Record El Niño 6.5x More Likely, Study Finds - The Energy Mix · https://www.theenergymix.com/climate-change-made-record-el-nino-6-5x-more-likely-study-finds/
 - 🆕 2026-12-15 · Google News: wildfire flood Canada · Toronto at ‘higher potential’ for flooding as rain hammers city - Toronto Star · https://www.thestar.com/news/gta/toronto-under-a-flood-warning-as-rain-hammers-the-city/article_6da824d3-e33a-410a-b9ab-37a4152eefa0.html
+- 🆕 2026-12-15 · Google News: lithium-ion fire Canada · Burlington Fire participates in Ontario’s 12 Days of Holiday Fire Safety campaign - burlington.ca · https://www.burlington.ca/news-and-notices/posts/media-releases/burlington-fire-participates-in-ontario-s-12-days-of-holiday-fire-safety-campaign/
 - 🆕 2026-12-15 · Canadian Press via Newswire (Canada) · DEFSEC Technologies Inc. Reports Revenue Growth for Fiscal 2026 · https://www.newswire.ca/news-releases/defsec-technologies-inc-reports-revenue-growth-for-fiscal-2026-802611790.html
 - 🆕 2026-12-15 · Google News: emergency management Canada · National Emergency Management Agency issues guidance for households on how to cope in a cyber attack - The Post NZ · https://www.thepost.co.nz/business/361135442/national-emergency-management-agency-issues-guidance-households-how-cope-cyber-attack
 - 🆕 2026-12-15 · Google News: lithium-ion fire Canada · Solidion Technology (NASDAQ: STI) to Acquire Expion Energy's (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal - PR Newswire Canada · https://www.newswire.ca/fr/news-releases/solidion-technology-nasdaq-sti-to-acquire-expion-energy-s-nasdaq-xpon-lithium-iron-phosphate-battery-business-in-all-cash-deal-891046504.html
 - 🆕 2026-12-15 · Google News: Ontario fire marshal · Owen Sound Fire and Emergency Services Receives 138 Smoke and Carbon Monoxide Alarms Through Provincial Safety Initiative | City of Owen Sound - City of Owen Sound · https://www.owensound.ca/news-and-public-notices/posts/owen-sound-fire-and-emergency-services-receives-138-smoke-and-carbon-monoxide-alarms-through-provincial-safety-initiative/
 - 🆕 2026-12-14 · Canadian Press via Newswire (Canada) · Donations Ease Impossible Choices for Edmonton Families this Christmas · https://www.newswire.ca/news-releases/donations-ease-impossible-choices-for-edmonton-families-this-christmas-870844771.html
 - 🆕 2026-12-14 · Google News: Ontario fire marshal · Eastern Ontario fire departments get safety boost from Enbridge - Brockville Recorder and Times · https://www.recorder.ca/news/eastern-ontario-fire-departments-get-safety-boost-from-enbridge/
-- 🆕 2026-12-14 · Google News: urban search and rescue · QPS committee recommends moving forward with bleacher replacement - Herald-Whig · https://whig.com/2026/12/14/qps-committee-recommends-moving-forward-with-bleacher-replacement/
-- 🆕 2026-12-14 · Google News: urban search and rescue · “It’s really important to help” - Herald-Whig · https://whig.com/2026/12/14/its-really-important-to-help/
-- 🆕 2026-12-14 · Google News: disaster insurance Canada · This year’s costliest NatCat loss just got more expensive - Canadian Underwriter · https://canadianunderwriter.ca/news/claims/this-years-costliest-natcat-loss-just-got-more-expensive/
 
 ## Fire service
+- 🆕 2026-12-15 · IAFC (via Google News) · Fire & Rescue Lieutenant / Deputy Fire Marshal in Manassas, VA - IAFC Career Center · https://careers.iafc.org/job/fire-rescue-lieutenant-deputy-fire-marshal-manassas-va-f6e1a4f5618ac61b9736b5e93d2e9612b
 - 🆕 2026-12-14 · Firefighting in Canada · How Canadian firefighters can drive department change without a degree · https://www.firefightingincanada.com/how-canadian-firefighters-can-drive-department-change-without-a-degree/
 - 🆕 2026-12-14 · Firefighting in Canada · Chief Miller Apparel now offering new Seek AttackPRO 300 thermal imaging camera · https://www.firefightingincanada.com/chief-miller-apparel-now-offering-new-seek-attackpro-300-thermal-imaging-camera/
 - 🆕 2026-12-14 · Firehouse · East Lyme, CT, Firefighter Dies Following Medical Emergency On Duty · https://www.firehouse.com/lodds/news/55424840/east-lyme-ct-firefighter-dies-following-medical-emergency-on-duty
@@ -54,21 +55,22 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-14 · Artemis (cat bonds) · Allianz sees Sconset Re II life sidecar as “scalable framework.” PG3 also an investor · https://www.artemis.bm/news/allianz-sees-sconset-re-ii-life-sidecar-as-scalable-framework-pg3-also-an-investor/?utm_source=rss&utm_medium=rss&utm_campaign=allianz-sees-sconset-re-ii-life-sidecar-as-scalable-framework-pg3-also-an-investor
 
 ## Policy, technology and communications
+- 🆕 2026-12-15 · Google News: public safety communications · The Herd: New hires, promotions & departures for 12.15.26 - Richmond BizSense · https://richmondbizsense.com/2026/12/15/the-herd-new-hires-promotions-departures-for-12-15-26/
+- 🆕 2026-12-15 · Google News: NG9-1-1 and situational awareness · Axon-SPD Real Time Crime Center? - East Valley Tribune · https://www.eastvalleytribune.com/axon-spd-real-time-crime-center/article_bf0b360b-4227-577a-a3e8-869575908f08.html
+- 🆕 2026-12-15 · Google News: public alerting · Saudi Civil Defense issues emergency alert in southwestern Jazan - Anadolu Ajansı · https://aa.com.tr/en/world/saudi-civil-defense-issues-emergency-alert-in-southwestern-jazan/4159260
+- 🆕 2026-12-15 · Google News: public alerting · Saudi Civil Defense raises emergency alert in southwestern Jazan region - thechronicle.com.ph · https://thechronicle.com.ph/saudi-civil-defense-raises-emergency-alert-in-southwestern-jazan-region/
+- 🆕 2026-12-15 · Google News: public safety communications · 911 department exempted from Freedom of Information Act - Cayman Compass · https://www.caymancompass.com/2026/12/15/911-department-to-be-exempt-from-freedom-of-information-act/
+- 🆕 2026-12-15 · Google News: emergency tech and AI · Dongkuk Steel Pledges 1 Billion Won Over Five Years for Fallen Firefighters' Families - Seoul Economic Daily · https://en.sedaily.com/business/2026/12/15/dongkuk-steel-pledges-1-billion-won-over-five-years-for
+- 🆕 2026-12-15 · Google News: GIS and remote sensing in emergencies · Flossmoor expands technology services with nearly $98,000 annual agreement - HF Chronicle · https://www.hfchronicle.com/2026/12/14/flossmoor-expands-technology-services-with-nearly-98000-annual-agreement/
+- 🆕 2026-12-15 · Google News: GIS and remote sensing in emergencies · Beyond mapping: NeoGeo is using geospatial intelligence to solve complex problems - Dailyhunt · https://m.dailyhunt.in/news/india/english/yourstory-epaper-yourstory/beyond+mapping+neogeo+is+using+geospatial+intelligence+to+solve+complex+problems-newsid-n2000664957
 - 🆕 2026-12-15 · Google News: GIS and remote sensing in emergencies · BEYOND MAPS: Can geographic intelligence transform SL? - The Morning · https://www.themorning.lk/articles/ysbk2PmdE35OQpqyLybh
 - 🆕 2026-12-15 · Google News: NG9-1-1 and situational awareness · Inside Seattle's Real Time Crime Center after expansion, public debate - KOMO · https://komonews.com/newsletter-daily/gallery/inside-seattles-real-time-traffic-center-after-expansion-public-debate-turning-on-cameras-safety-sodo-central-district-capitol-hill-seattle-police-councilmember-alexis-mercedes-rinck?photo=3
-- 🆕 2026-12-15 · Google News: emergency tech and AI · Dongkuk Steel Group signs long-term support agreement with families of firefighters who died in the line of duty - 머니투데이 · https://www.mt.co.kr/en/industry/2026/12/15/2026121509083576253
-- 🆕 2026-12-14 · Google News: emergency tech and AI · How Green Bay firefighters use drones - WBAY · https://www.wbay.com/video/2026/12/14/how-green-bay-firefighters-use-drones/
-- 🆕 2026-12-14 · Google News: drones and RPAS in public safety · Green Bay drones used on nearly 1,300 police calls, captain says - WBAY · https://www.wbay.com/2026/12/14/green-bay-drones-used-nearly-1300-police-calls-captain-says/
-- 🆕 2026-12-14 · Google News: incident command and IMS · Sooke backs FireSmart grant, passes on disaster risk funding - Sooke News Mirror · https://sookenewsmirror.com/2026/12/14/sooke-backs-firesmart-grant-passes-on-disaster-risk-funding/
-- 🆕 2026-12-14 · Google News: emergency dispatch operations · ATLANTIC COUNTY, NJ, LEADERS RENEW PUSH FOR CENTRAL 9-1-1 DISPATCH CENTER - Firefighter Close Calls · https://www.firefighterclosecalls.com/atlantic-county-nj-leaders-renew-push-for-central-9-1-1-dispatch-center/
-- 🆕 2026-12-14 · Google News: emergency tech and AI · Standing With Los Angeles Firefighters - Investing News Network · https://investingnews.com/standing-with-los-angeles-firefighters/
-- 🆕 2026-12-14 · Google News: NG9-1-1 and situational awareness · Myrtle Beach Police Department’s Real Time Crime Center assists with assault suspect pursuit and arrest - WBTW · https://www.wbtw.com/news/grand-strand/myrtle-beach/myrtle-beach-police-departments-real-time-crime-center-assists-with-assault-suspect-pursuit-and-arrest/
-- 🆕 2026-12-14 · Google News: NG9-1-1 and situational awareness · NG911 for Enterprises: Readiness Starts Before the Call - Everbridge · https://www.everbridge.com/blog/ng911-is-here/
 
 ## Agencies and research centres
+- 🆕 2026-12-15 · GDACS orange and red alerts · Green earthquake (Magnitude 5.3M, Depth:10km) in Russia 15/12/2026 06:21 UTC, 3 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582695
+- 🆕 2026-12-15 · GDACS orange and red alerts · Green earthquake (Magnitude 4.5M, Depth:567.146km) in Fiji 14/12/2026 23:16 UTC, 2 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582683
+- 🆕 2026-12-15 · NFPA (via Google News) · NFPA 403 - NFPA LiNK® · https://link.nfpa.org/all-publications/403/1956
 - 🆕 2026-12-15 · GDACS orange and red alerts · Green earthquake (Magnitude 4.8M, Depth:10km) in Russia 15/12/2026 02:54 UTC, 3 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582679
-- 🆕 2026-12-15 · GDACS orange and red alerts · Green earthquake (Magnitude 4.7M, Depth:77.804km) in Philippines 15/12/2026 02:25 UTC, 1.5 million in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582676
-- 🆕 2026-12-15 · GDACS orange and red alerts · Green earthquake (Magnitude 4.7M, Depth:10km) in Ryukyu Islands, Japan 15/12/2026 02:19 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582675
 - 🆕 2026-12-15 · Canadian Red Cross (via Google News) · Alberta Volunteer John Napier Inducted Into the Order of Red Cross - Red Cross · https://www.redcross.ca/in-your-community/alberta/news-and-stories/alberta-volunteer-john-napier-inducted-into-the-order-of-red-cross
 - 🆕 2026-12-14 · NFPA (via Google News) · NFPA 90B - NFPA LiNK® · https://link.nfpa.org/all-publications/90B/1960
 - 🆕 2026-12-14 · PreventionWeb · Becoming disaster ready: Strengthening national society preparedness and readiness in Asia Pacific · https://www.preventionweb.net/publication/documents-and-publications/becoming-disaster-ready-strengthening-national-society

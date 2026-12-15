@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-15 03:48 UTC
+# Podcast episodes · generated 2026-12-15 07:05 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-14 · Power & Politics (CBC) · 60 min · Remembering former prime minister Paul Martin · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_CBCPOWERANDPOLITICS_P/media/cbcpowerandpolitics/cbcpowerandpolitics-bEOLOUFn-20261214.mp3 — Power & Politics unpacks the legacy of former prime minister Paul Martin — speaking to some of those who worked closest 

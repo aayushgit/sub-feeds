@@ -25,12 +25,12 @@
  "https://www.cbc.ca/webfeed/rss/rss-canada-toronto": {},
  "https://www.cbc.ca/webfeed/rss/rss-canada": {},
  "https://globalnews.ca/toronto/feed/": {
-  "etag": "W/\"3a08b4536502011f12355903af9dbe58\"",
-  "modified": "Wed, 16 Dec 2026 02:29:47 GMT"
+  "etag": "W/\"14b708d29128d31467afcda8d475484f\"",
+  "modified": "Wed, 16 Dec 2026 04:12:46 GMT"
  },
  "https://globalnews.ca/canada/feed/": {
-  "etag": "W/\"3a08b4536502011f12355903af9dbe58\"",
-  "modified": "Wed, 16 Dec 2026 02:29:47 GMT"
+  "etag": "W/\"4769276570190428f16c3fe73cd08a5f\"",
+  "modified": "Wed, 16 Dec 2026 04:13:13 GMT"
  },
  "https://news.google.com/rss/search?q=site:ctvnews.ca+toronto+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://news.google.com/rss/search?q=%22Toronto+Fire%22+OR+%22Toronto+firefighters%22+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
@@ -47,8 +47,8 @@
   "modified": "Tue, 15 Dec 2026 14:45:23 GMT"
  },
  "https://www.nist.gov/news-events/news/rss.xml": {
-  "etag": "\"1797388271-gzip\"",
-  "modified": "Wed, 16 Dec 2026 02:31:11 GMT"
+  "etag": "\"1797395428-gzip\"",
+  "modified": "Wed, 16 Dec 2026 04:30:28 GMT"
  },
  "https://news.google.com/rss/search?q=site:fsri.org+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://news.google.com/rss/search?q=site:nfpa.org+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
@@ -91,14 +91,14 @@
  "https://news.google.com/rss/search?q=site:iclr.org+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://news.google.com/rss/search?q=site:redcross.ca+when:7d&hl=en-CA&gl=CA&ceid=CA:en": {},
  "https://www.gdacs.org/xml/rss_24h.xml": {
-  "etag": "W/\"3e60972298ddd1:0\"",
-  "modified": "Wed, 16 Dec 2026 02:57:06 GMT"
+  "etag": "\"5f5b16b4158ddd1:0\"",
+  "modified": "Wed, 16 Dec 2026 04:27:04 GMT"
  },
  "https://www.firehouse.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D": {
-  "modified": "Wed, 16 Dec 2026 02:10:29 GMT"
+  "modified": "Wed, 16 Dec 2026 04:10:21 GMT"
  },
  "https://nhess.copernicus.org/xml/rss2_0.xml": {
-  "etag": "\"6d48-662b1edc0b8bc-gzip\"",
+  "etag": "\"6d48-662b1edbdfc2d-gzip\"",
   "modified": "Tue, 15 Dec 2026 20:23:17 GMT"
  },
  "https://api.crossref.org/journals/1547-7355/works?sort=created&order=desc&rows=25": {},
@@ -375,8 +375,8 @@
  },
  "https://www.crhnet.ca/": {},
  "https://crhnet.ca/feed/": {
-  "etag": "W/\"772c36eebe0159589d808e9d4aad174a\"",
-  "modified": "Wed, 02 Dec 2026 02:30:58 GMT"
+  "etag": "W/\"1032e293debb990c64e8c6e5ad6fcbb6\"",
+  "modified": "Wed, 16 Dec 2026 03:29:00 GMT"
  },
  "https://www.iafc.org/": {},
  "https://www.iafc.org/feed/": {},
@@ -396,8 +396,8 @@
   "etag": "W/\"c0025dbfceef34e46d27a4a44ca60b94\""
  },
  "https://trca.ca/news/feed/": {
-  "etag": "W/\"630fd5deac9d6ac218f6c86bda5606f1\"",
-  "modified": "Tue, 15 Dec 2026 00:45:17 GMT"
+  "etag": "W/\"43bb65c034ce3d6a3359b804635ba201\"",
+  "modified": "Tue, 15 Dec 2026 18:58:34 GMT"
  },
  "https://datacolada.org/": {},
  "https://datacolada.org/feed": {
@@ -585,7 +585,7 @@
  "https://api.openalex.org/works?search=%28%22machine%20learning%22%20OR%20%22deep%20learning%22%20OR%20%22large%20language%20model%22%20OR%20%22artificial%20intelligence%22%29%20AND%20%28%22emergency%20medical%20services%22%20OR%20%22fire%20service%22%20OR%20%22emergency%20management%22%20OR%20%22disaster%20response%22%20OR%20dispatch%29&filter=from_publication_date:2026-10-22,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%22incident%20command%22%20OR%20%22incident%20management%20system%22%20OR%20%22situational%20awareness%22%20AND%20emergency%20OR%20%22common%20operating%20picture%22&filter=from_publication_date:2026-10-22,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://www.newswire.ca/rss/news-releases-list.rss": {
-  "modified": "Wed, 16 Dec 2026 02:55:38 GMT"
+  "modified": "Wed, 16 Dec 2026 04:29:42 GMT"
  },
  "https://api.openalex.org/works?search=%22emergency%20management%22%20OR%20%22disaster%20management%22%20OR%20%22disaster%20response%22&filter=from_publication_date:2026-10-23,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%22fire%20service%22%20OR%20firefighter%20OR%20firefighters%20OR%20%22fire%20department%22&filter=from_publication_date:2026-10-23,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
@@ -1111,8 +1111,8 @@
  "https://api.openalex.org/works?search=%28%22machine%20learning%22%20OR%20%22deep%20learning%22%20OR%20%22large%20language%20model%22%20OR%20%22artificial%20intelligence%22%29%20AND%20%28%22emergency%20medical%20services%22%20OR%20%22fire%20service%22%20OR%20%22emergency%20management%22%20OR%20%22disaster%20response%22%20OR%20dispatch%29&filter=from_publication_date:2026-11-28,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%22incident%20command%22%20OR%20%22incident%20management%20system%22%20OR%20%22situational%20awareness%22%20AND%20emergency%20OR%20%22common%20operating%20picture%22&filter=from_publication_date:2026-11-28,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://www.thestar.com/search/?f=rss&t=article&c=news/gta*&l=50&s=start_time&sd=desc": {
-  "etag": "W/b42541fbb23e54b08042b2cea934a989",
-  "modified": "Wed, 16 Dec 2026 02:58:12 GMT"
+  "etag": "W/9f7290f52714783d2f3c8a24125853c3",
+  "modified": "Wed, 16 Dec 2026 04:30:45 GMT"
  },
  "https://api.openalex.org/works?search=%22emergency%20management%22%20OR%20%22disaster%20management%22%20OR%20%22disaster%20response%22&filter=from_publication_date:2026-11-29,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},
  "https://api.openalex.org/works?search=%22fire%20service%22%20OR%20firefighter%20OR%20firefighters%20OR%20%22fire%20department%22&filter=from_publication_date:2026-11-29,type:article,primary_location.source.type:journal&sort=publication_date:desc&per-page=25": {},

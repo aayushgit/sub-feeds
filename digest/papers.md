@@ -1,4 +1,4 @@
-# New papers · generated 2026-12-16 02:59 UTC
+# New papers · generated 2026-12-16 04:33 UTC
 Research first seen in the last ~30 hours (journal feeds, Crossref, OpenAlex, arXiv, Semantic Scholar), most on-topic first. Each line: date · venue · title · link · open-access link if any — start of abstract.
 
 - 2026-12-16 · IJDRR · Estimation of Annual Earthquake-Induced Landslide Occurrence Probabilities from Calibrated Machine Learning Predictions and Seismic Hazard Curves · https://www.sciencedirect.com/science/article/pii/S2212420926006047?dgcid=rss_sd_all — Publication date: December 2026 Source: International Journal of Disaster Risk Reduction, Volume 147 Author(s): Hiroki Ishibashi, Keigo Kawara

@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-16 18:06 UTC
+# Podcast episodes · generated 2026-12-16 19:39 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-16 · Front Burner (CBC) · 27 min · The end of Benjamin Netanyahu? · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_FRONTBURNER_P/media/frontburner/frontburner-JwmXlki6-20261216.mp3 — Benjamin Netanyahu is one of the most consequential and polarizing figures in Israeli history. Across three terms as Pri

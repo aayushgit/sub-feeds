@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-18 14:01 UTC
+# Podcast episodes · generated 2026-12-18 15:57 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-18 · Smart Firefighting · 40 min · Why the Fire Service Needs a Seat at the Table with Ryan Falkenstein-Smith and Michelle Royal | Episode 339 · https://SmartFirefighting.podbean.com/e/why-the-fire-service-needs-a-seat-at-the-table-with-ryan-falkenstein-smith-and-michelle-royal-episode-339/ — The NIST Super Intelligence in the Fire Service Workshop takes place January 26 and 27, 2027, in Gaithersburg, Maryland,

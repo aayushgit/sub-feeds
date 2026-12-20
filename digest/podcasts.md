@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-19 15:12 UTC
+# Podcast episodes · generated 2026-12-20 13:32 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-19 · Power & Politics (CBC) · 45 min · The Yearly Wrap 2026 · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_CBCPOWERANDPOLITICS_P/media/cbcpowerandpolitics/cbcpowerandpolitics-kbxWNPEm-20261219.mp3 — The Power and Politics Weekly Wrap panel — Zain Velji, Michael Solberg and Laura D'Angelo — wraps the biggest political 

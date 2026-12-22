@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-22 15:06 UTC
+# Podcast episodes · generated 2026-12-22 17:15 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-22 · Front Burner (CBC) · 28 min · Encore: Can liberal democracy be saved? · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_FRONTBURNER_P/media/frontburner/frontburner-cQ0RQdLS-20261217.mp3 — Is liberal democracy dying? If so, can it be revived? Today, we return one of Jayme’s favourite interviews of the year: 

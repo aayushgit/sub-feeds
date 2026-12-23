@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-23 14:58 UTC
+# Podcast episodes · generated 2026-12-23 16:52 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-23 · Better Every Shift (FireRescue1) · 39 min · From 2026 turmoil to 2027 ‘small ball’ · https://sidealpha.podbean.com/e/from-2026-turmoil-to-2027-small-ball/ — If 2026 was the year of political and leadership turmoil, 2027 might be the year of small ball — a time to get back to t

@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-24 14:55 UTC
+# Podcast episodes · generated 2026-12-24 16:51 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-23 · Power & Politics (CBC) · 46 min · The top five political newsmakers of 2026 · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_CBCPOWERANDPOLITICS_P/media/cbcpowerandpolitics/cbcpowerandpolitics-jjopGuD8-20261217.mp3 — Host David Cochrane and Power Panelists Carlene Variyan, Tim Powers, Jordan Leichnitz and Charelle Evelyn count down the

@@ -1,4 +1,4 @@
-# Daily feed digest · generated 2026-12-26 14:16 UTC
+# Daily feed digest · generated 2026-12-26 15:55 UTC
 Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first seen in the last 24 hours, so not in yesterday's digest); unread items come first in each section. Open the link before relying on any detail.
 
 ## City of Toronto
@@ -6,6 +6,8 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-25 · Toronto Open Data (newest datasets) · ChildCareSafe™ Infection Control inspection results · https://open.toronto.ca/dataset/childcaresafe
 
 ## News
+- 🆕 2026-12-26 · Google News: Ontario fire marshal · Man found dead after Christmas Day house fire in Hamilton - insauga.com · https://www.insauga.com/man-found-dead-after-christmas-day-house-fire-in-hamilton/
+- 🆕 2026-12-26 · Global News Toronto · Rogers says customer data may have been accessed in cyberattack · https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/
 - 🆕 2026-12-26 · Google News: Ontario fire marshal · Man dead in Stoney Creek house fire - CBC · https://www.cbc.ca/news/canada/hamilton/man-dead-stoney-creek-house-fire-9.7474975
 - 🆕 2026-12-26 · Google News: Ontario fire marshal · Ontario Fire Marshal investigating fatal Stoney Creek fire - FlamboroughToday.com · https://www.flamboroughtoday.com/police-beat/ontario-fire-marshal-investigating-fatal-stoney-creek-fire-13172271
 - 🆕 2026-12-26 · CTV News Toronto (via Google News) · Chow says higher property taxes possible for Toronto in 2027 - CTV News · https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/chow-says-higher-property-taxes-possible-for-toronto-in-2027/
@@ -14,14 +16,12 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-26 · Toronto Star GTA · Why quitting the internet has become virtually impossible · https://www.thestar.com/news/gta/why-quitting-the-internet-has-become-virtually-impossible/article_646a5a79-52a5-485d-9109-daac2855a522.html
 - 🆕 2026-12-26 · Toronto Star GTA · Outages? Disruptions? Cyberattacks? We've seen lots in recent years. These were some of the big ones · https://www.thestar.com/news/gta/outages-disruptions-cyberattacks-we-ve-seen-lots-in-recent-years-these-were-some-of-the-big-ones/article_462a654f-a079-4325-9901-9c172d23d3a4.html
 - 🆕 2026-12-26 · Google News: emergency management Canada · Canada urges households to prepare for cyberattacks and outages - Operativ Məlumat Mərkəzi · https://operativmm.az/en/post/canada-urges-households-to-prepare-for-cyberattacks-and-outages/94346
-- 🆕 2026-12-26 · CBC Canada · Inside the liquor thefts that plagued city hall after the Halifax Explosion · https://www.cbc.ca/news/canada/nova-scotia/halifax-explosion-1917-halifax-city-hall-liquor-thefts-9.7464059?cmp=rss
-- 🆕 2026-12-26 · Google News: wildfire flood Canada · New Zealand wildfire destroys 16 homes, forces hundreds to evacuate - Al Jazeera · https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate
 
 ## Fire service
 - 🆕 2026-12-26 · Firehouse · Tree Falls on Pennsylvania Pumper Responding to Storm · https://www.firehouse.com/apparatus/type/pumper/news/55427126/tree-falls-on-pennsylvania-pumper-responding-to-storm
 - 🆕 2026-12-26 · Firehouse · After 28 Years of Vacancy, Syracuse, NY, Firefighter Restores Childhood Apartment Building · https://www.firehouse.com/off-duty/news/55427123/after-28-years-of-vacancy-syracuse-ny-firefighter-restores-childhood-apartment-building
 - 🆕 2026-12-26 · Firehouse · Detroit Firefighter Rescues Child, Two Women from Christmas Morning Fire · https://www.firehouse.com/operations-training/video/55427125/detroit-firefighter-rescues-child-two-women-from-christmas-morning-fire
-- 🆕 2026-12-25 · IAFC (via Google News) · Deputy Fire Chief of Administrative Services in Paducah, KY - IAFC Career Center · https://careers.iafc.org/job/deputy-fire-chief-of-administrative-services-paducah-ky-97776534fe1acbbbaf600fa9a763aee5b
+- 2026-12-25 · IAFC (via Google News) · Deputy Fire Chief of Administrative Services in Paducah, KY - IAFC Career Center · https://careers.iafc.org/job/deputy-fire-chief-of-administrative-services-paducah-ky-97776534fe1acbbbaf600fa9a763aee5b
 
 ## Other fire departments
 - 🆕 2026-12-26 · Google News: big international fire services · Huge flat fire draws 60 firefighters to scene as dozens call 999 - London Now · https://www.london-now.co.uk/news/26847585.canning-road-stratford-fire---60-firefighters-scene/
@@ -44,23 +44,24 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-24 · Google News: Toronto budget and finance · Olivia Chow’s Mayoral Win Was Not a Vote for Toronto’s Status Quo - ontariopost.ca · https://ontariopost.ca/article/olivia-chow-s-mayoral-win-was-not-a-vote-for-toronto-s-status-quo
 
 ## Policy, technology and communications
+- 🆕 2026-12-26 · Google News: GIS and remote sensing in emergencies · China launches new remote sensing satellites into orbit - CGTN · https://news.cgtn.com/news/2026-12-26/China-launches-new-remote-sensing-satellites-into-orbit-1TceX1fdRu0/p.html
+- 🆕 2026-12-26 · Google News: GIS and remote sensing in emergencies · China launches new remote sensing satellite group - Xinhua · https://english.news.cn/20261226/a02224d4f8b6429c8d98e5a1eb388770/c.html
 - 🆕 2026-12-26 · Google News: GIS and remote sensing in emergencies · China launches new remote sensing satellite group - 巴士的報 · https://www.bastillepost.com/global/article/6487717-china-launches-new-remote-sensing-satellite-group-8
 - 🆕 2026-12-26 · Google News: incident command and IMS · COE issues green alert for entire Atlantic coastline - Dominican Today · https://dominicantoday.com/coe-issues-green-alert-for-entire-atlantic-coastline/
 - 🆕 2026-12-26 · Google News: emergency tech and AI · Fire on building roof in central Paphos put out by firefighters - Cyprus Inform · https://www.kiprinform.com/en/news/fire-on-building-roof-in-central-paphos-put-out-by-firefighters/
+- 🆕 2026-12-26 · Google News: emergency tech and AI · Firefighters douse top-floor flat blaze in To Kwa Wan, no injuries reported - clb.org.hk · https://clb.org.hk/en/hong-kong/Firefighters-douse-top-floor-flat-blaze-in-To-Kwa-Wan-no-inj-80193d
 - 🆕 2026-12-26 · Google News: incident command and IMS · Five minors treated for alcohol poisoning during Christmas festivities - Dominican Today · https://dominicantoday.com/five-minors-treated-for-alcohol-poisoning-during-christmas-festivities/
 - 🆕 2026-12-26 · Google News: emergency tech and AI · Russia Says It Hit Kyiv Power Plant as Christmas Truce Expired - The Defense Post · https://thedefensepost.com/2026/12/26/russia-says-it-hit-kyiv-power-plant-as-christmas-truce-expired/
 - 🆕 2026-12-26 · Google News: emergency dispatch operations · Six Vehicles Collide in Chain-Reaction Crash in Seoul's Guui-dong, 7 Injured - 뉴스1 · https://www.news1.kr/en/national/1000024053
 - 🆕 2026-12-26 · Google News: emergency dispatch operations · Izard County Sheriff’s Office Reminds Residents of 911 Text Messaging Feature - Ozark Radio News · https://ozarkradionews.com/local-news/izard-county-sheriffs-office-reminds-residents-of-911-text-messaging-feature
-- 🆕 2026-12-26 · Google News: emergency dispatch operations · Rīga StratCom centre publishes new Russia report / Article - Latvian Public Service Media · https://eng.lsm.lv/article/society/defence/10.08.2026-riga-stratcom-centre-publishes-new-russia-report.a658250/
-- 🆕 2026-12-26 · Google News: NG9-1-1 and situational awareness · A look back at the police response to the Brown University shooting - The Providence Journal · https://www.providencejournal.com/picture-gallery/news/2026/12/26/photos-providence-police-mayor-reactions-brown-university-shooting-december-2025/92842399007/
-- 🆕 2026-12-26 · Google News: emergency tech and AI · University of Hawaii to lead AI disaster response project - cedarnews.net · https://cedarnews.net/newstasks/1345503/university-hawaii-lead-ai-disaster-response-project/
 
 ## Agencies and research centres
+- 🆕 2026-12-26 · GDACS orange and red alerts · Green earthquake (Magnitude 5M, Depth:34.676km) in Chile 26/12/2026 14:57 UTC, 40 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584474
 - 🆕 2026-12-26 · GDACS orange and red alerts · Green earthquake (Magnitude 4.6M, Depth:21.843km) in India 26/12/2026 08:56 UTC, 2.9 million in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584448
 - 🆕 2026-12-26 · GDACS orange and red alerts · Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449
-- 🆕 2026-12-26 · GDACS orange and red alerts · Green earthquake (Magnitude 4.9M, Depth:10km) in Mid-Indian Ridge 26/12/2026 07:41 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584443
+- 🆕 2026-12-24 · UL FSRI (via Google News) · NERIS Login - Fire Safety Research Institute - NERIS · https://neris.fsri.org/admin/account
 - 🆕 2026-12-24 · NFPA (via Google News) · NFPA Journal Articles: Dispatches - National Fire Protection Association (NFPA) · https://www.nfpa.org/news-blogs-and-articles/nfpa-journal/dispatches
-- 🆕 2026-12-24 · NFPA (via Google News) · NFPA Journal Perspectives - National Fire Protection Association (NFPA) · https://www.nfpa.org/news-blogs-and-articles/nfpa-journal/perspectives
+- 2026-12-24 · NFPA (via Google News) · NFPA Journal Perspectives - National Fire Protection Association (NFPA) · https://www.nfpa.org/news-blogs-and-articles/nfpa-journal/perspectives
 
 ## Blogs and newsletters
-- 🆕 2026-12-24 · Recovery Diva (Claire Rubin) · Enhancing the State Role in Recovery · https://recoverydiva.com/2026/12/24/enhancing-the-state-role-in-recovery/
+- 2026-12-24 · Recovery Diva (Claire Rubin) · Enhancing the State Role in Recovery · https://recoverydiva.com/2026/12/24/enhancing-the-state-role-in-recovery/

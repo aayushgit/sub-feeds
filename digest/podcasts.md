@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-25 16:52 UTC
+# Podcast episodes · generated 2026-12-26 14:16 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-24 · Power & Politics (CBC) · 45 min · Political Pulse panel on stories to watch in 2027 | Power & Politics · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_CBCPOWERANDPOLITICS_P/media/cbcpowerandpolitics/cbcpowerandpolitics-RSQjTIQO-20261221.mp3 — The Power and Politics panel of political insiders — Greg MacEachern, Mélanie Richer and Fred DeLorey — on Canadian poli

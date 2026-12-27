@@ -1,4 +1,4 @@
-# New papers · generated 2026-12-27 14:40 UTC
+# New papers · generated 2026-12-27 16:39 UTC
 Research first seen in the last ~30 hours (journal feeds, Crossref, OpenAlex, arXiv, Semantic Scholar), most on-topic first. Each line: date · venue · title · link · open-access link if any — start of abstract.
 
 - 2026-12-26 · IJDRR · Predicting Human Non-Adaptive Behavior During Building Fires Using an Ontology-Supported Hybrid Case-Based Reasoning and Machine Learning Approach · https://www.sciencedirect.com/science/article/pii/S2212420926006187?dgcid=rss_sd_all — Publication date: 1 January 2027 Source: International Journal of Disaster Risk Reduction, Volume 148 Author(s): Xiaolu Xia, Nan Li

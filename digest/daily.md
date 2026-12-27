@@ -1,7 +1,8 @@
-# Daily feed digest · generated 2026-12-27 14:40 UTC
+# Daily feed digest · generated 2026-12-27 16:39 UTC
 Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first seen in the last 24 hours, so not in yesterday's digest); unread items come first in each section. Open the link before relying on any detail.
 
 ## News
+- 🆕 2026-12-27 · Google News: wildfire flood Canada · Christmas flood forces market to stay shut - Yahoo News Canada · https://ca.news.yahoo.com/christmas-flood-forces-market-stay-150521474.html
 - 🆕 2026-12-27 · CTV News Toronto (via Google News) · 3 people transported to hospital after fire at downtown apartment building - CTV News · https://www.ctvnews.ca/toronto/article/3-people-transported-to-hospital-after-fire-at-downtown-apartment-building/
 - 🆕 2026-12-27 · Google News: disaster insurance Canada · How Trump’s Weather Bill Could Benefit Millions of Canadians - Newsweek · https://www.newsweek.com/trump-weather-bill-could-benefit-millions-canadians-12861020
 - 🆕 2026-12-27 · Google News: Toronto fire · Search conducted after Toronto Islands ferry incident - CBC · https://www.cbc.ca/news/canada/toronto/ferry-toronto-islands-passenger-9.7475226
@@ -11,7 +12,6 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 🆕 2026-12-27 · Google News: Ontario fire marshal · Man dead in Stoney Creek house fire: Hamilton police - CBC · https://www.cbc.ca/news/canada/hamilton/man-dead-stoney-creek-house-fire-9.7474975
 - 🆕 2026-12-26 · Google News: Ontario fire marshal · Male found dead in burning home in Stoney Creek on Christmas Day - CTV News · https://www.ctvnews.ca/toronto/local/hamilton/article/male-found-dead-in-burning-home-in-stoney-creek-on-christmas-day/
 - 🆕 2026-12-26 · CBC Canada · Canada cruises past Switzerland in world junior opener · https://www.cbc.ca/sports/hockey/canada-switzerland-world-junior-2027-9.7475074?cmp=rss
-- 🆕 2026-12-26 · Google News: Ontario fire marshal · Man Dies After Christmas Day House Fire in Hamilton - cwibc.co.id · https://cwibc.co.id/en/man-dies-hamilton-christmas-house-fire
 
 ## Fire service
 - 2026-12-26 · Firehouse · Tree Falls on Pennsylvania Pumper Responding to Storm · https://www.firehouse.com/apparatus/type/pumper/news/55427126/tree-falls-on-pennsylvania-pumper-responding-to-storm
@@ -19,11 +19,11 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 2026-12-26 · Firehouse · Detroit Firefighter Rescues Child, Two Women from Christmas Morning Fire · https://www.firehouse.com/operations-training/video/55427125/detroit-firefighter-rescues-child-two-women-from-christmas-morning-fire
 
 ## Other fire departments
+- 🆕 2026-12-27 · Google News: big international fire services · Four deliberate fires hit Drongan farm in less than a month, figures show - Cumnock Chronicle · https://www.cumnockchronicle.com/news/26828725.four-deliberate-fires-recorded-drongan-farm-month/
 - 🆕 2026-12-27 · Fire Engineering · Fire at Retirement Home in Brazil Kills 14, Officials Say · https://www.fireengineering.com/fire-safety/fire-at-retirement-home-in-brazil-kills-14-officials-say/
 - 🆕 2026-12-27 · Google News: big international fire services · Letters: What does Chicago’s budget mean to a mother on the South Side? - Chicago Tribune · https://www.chicagotribune.com/2026/12/27/letters-122726-chicago-budget/
 - 🆕 2026-12-27 · Google News: Canadian fire departments · Sandisfield’s new fire chief seeks stability after turnover - Berkshire Eagle · https://www.berkshireeagle.com/newssouthern-berkshires/sandisfields-new-fire-chief-seeks-stability-after-turnover/5701098
 - 🆕 2026-12-27 · Google News: big international fire services · Firefighters Say Remove and Recycle Your Christmas Tree | Los Angeles Fire Department - Los Angeles City Fire Department · https://lafd.org/news/firefighters-say-remove-and-recycle-your-christmas-tree
-- 🆕 2026-12-26 · Google News: big international fire services · The fire risks to check before Christmas at home - Times News Group · https://timesnewsgroup.com.au/tweedcoasttimes/news/the-fire-risks-to-check-before-christmas-at-home/
 - 🆕 2026-12-26 · Google News: Canadian fire departments · Town's firefighters say recent incident exposes insufficient staffing - OrilliaMatters.com · https://www.orilliamatters.com/local-news/towns-firefighters-say-recent-incident-exposes-insufficient-staffing-13150513
 - 🆕 2026-12-26 · Fire Engineering · Firefighter Saves Family Trapped in Burning MI Home · https://www.fireengineering.com/firefighting/firefighter-saves-family-trapped-in-burning-mi-home/
 - 🆕 2026-12-26 · Fire Engineering · Christmas Day Apartment Fire Displaces About 40 People in CA · https://www.fireengineering.com/firefighting/christmas-day-apartment-fire-displaces-about-40-people-in-ca/
@@ -41,18 +41,18 @@ Last 48 hours. Each line: date · source · title · link. 🆕 = unread (first 
 - 2026-12-25 · Google News: Toronto budget and finance · TERRAZZANO: New Year’s resolution for politicians: Stop taxing so much - Toronto Sun · https://torontosun.com/opinion/columnists/new-years-resolution-politicians/
 
 ## Policy, technology and communications
+- 🆕 2026-12-27 · Google News: GIS and remote sensing in emergencies · China launches 12 satellites aboard sea-based rocket - وكالة سبأ · https://www.saba.ye/en/news3869674.htm
 - 🆕 2026-12-27 · Google News: drones and RPAS in public safety · Review Synthesizes Deployable and Emerging Intelligent Drone Technologies for Public Safety - Bioengineer.org · https://bioengineer.org/review-synthesizes-deployable-and-emerging-intelligent-drone-technologies-for-public-safety/
 - 🆕 2026-12-27 · Google News: public alerting · 610 no-shows on day 3 of Po Pin Chau booking system - TVB · https://news.tvb.com/en/1214061-610noshowsonday3ofPoPinChaubookingsystem
 - 🆕 2026-12-27 · Google News: public safety communications · Logging the lighter side of 911 calls - Scranton Times-Tribune · https://www.thetimes-tribune.com/2026/12/27/1838948/
 - 🆕 2026-12-27 · Google News: NG9-1-1 and situational awareness · New Zealand Police intelligence system hacked, data potentially stolen - NewsBytes · https://www.newsbytesapp.com/news/science/new-zealand-police-s-operational-intelligence-system-hacked-on-christmas-eve/story
 - 🆕 2026-12-27 · Google News: GIS and remote sensing in emergencies · APCRDA Recruitment 2026: 10 Vacancies, Apply Online - FreeJobAlert.Com · https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409
 - 🆕 2026-12-27 · Google News: GIS and remote sensing in emergencies · China launches 12 satellites, completing first phase of Geely constellation - سانا · https://sana.sy/en/miscellaneous/2371806/
+- 🆕 2026-12-27 · Google News: emergency dispatch operations · Male patient complains of toothache near South Bend, South Bend IN - NewsBreak: Local News & Alerts · https://www.newsbreak.com/south-bend-in/crime/8084-12573_1798359869_pgoueavk-male-patient-complains-of-toothache-near-south-bend
 - 🆕 2026-12-27 · Google News: drones and RPAS in public safety · Russian drone enters Polish airspace - OnlineKhabar English News · https://english.onlinekhabar.com/russian-drone-enters-polish-airspace.html
 - 🆕 2026-12-27 · Google News: emergency tech and AI · Larnaca: firefighters free person trapped after car leaves motorway at Livadia - Cyprus Inform · https://www.kiprinform.com/en/news/larnaca-firefighters-free-person-trapped-after-car-leaves-motorway-at-livadia/
-- 🆕 2026-12-27 · Google News: GIS and remote sensing in emergencies · Geospatial Tools Could Strengthen Food Security Against Floods In The Lower Benue, Says Adalikwu - Independent Newspaper Nigeria · https://independent.ng/geospatial-tools-could-strengthen-food-security-against-floods-in-the-lower-benue-says-adalikwu/
-- 🆕 2026-12-27 · Google News: NG9-1-1 and situational awareness · Examine why the proliferation of space debris in Low Earth Orbit threatens sustainable space operations. How can Space Situational Awareness systems effectively mitigate collision risks during crewed missions? – GKToday - GK Today · https://www.gktoday.in/mains-question/examine-why-the-proliferation-of-space-debris-in-low-earth-orbit-threatens-sustainable-space-operations-how-can-space-situational-awareness-systems-effectively-mitigate-collision-risks-during-crewed/
 
 ## Agencies and research centres
+- 🆕 2026-12-27 · GDACS orange and red alerts · Green earthquake (Magnitude 4.5M, Depth:29.806km) in Kazakhstan 27/12/2026 13:59 UTC, 80 thousand in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584640
 - 🆕 2026-12-27 · GDACS orange and red alerts · Green earthquake (Magnitude 4.9M, Depth:10km) in India 27/12/2026 12:29 UTC, 3.4 million in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584610
 - 🆕 2026-12-27 · GDACS orange and red alerts · Green earthquake (Magnitude 4.7M, Depth:10km) in Reykjanes Ridge 27/12/2026 11:27 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584605
-- 🆕 2026-12-27 · GDACS orange and red alerts · Green earthquake (Magnitude 5M, Depth:10km) in Reykjanes Ridge 27/12/2026 11:47 UTC, No people affected in 100km. · http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584601

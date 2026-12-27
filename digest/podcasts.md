@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-27 14:40 UTC
+# Podcast episodes · generated 2026-12-27 16:39 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-27 · The Climate Question (BBC) · 26 min · What do ice cores tells us about climate change? · http://www.bbc.co.uk/programmes/w3ct99jn — What can ice cores tell us about the atmosphere millions of years ago? These cylinders of ice, drilled from glaciers and

@@ -1,4 +1,4 @@
-# Podcast episodes · generated 2026-12-31 17:31 UTC
+# Podcast episodes · generated 2027-01-01 15:53 UTC
 Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · length · episode · link — short description.
 
 - 2026-12-30 · Front Burner (CBC) · 42 min · The Missing Boys from When it All Went Wrong · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_FRONTBURNER_P/media/frontburner/frontburner-uM6lIoPw-20261229.mp3 — When it All Went Wrong is a new investigative podcast about who gets hurt when the systems meant to protect us fail. Wit
@@ -11,4 +11,3 @@ Aayush's Apple Podcasts subscriptions, last 14 days. Each line: date · show · 
 - 2026-12-23 · Better Every Shift (FireRescue1) · 39 min · From 2026 turmoil to 2027 ‘small ball’ · https://sidealpha.podbean.com/e/from-2026-turmoil-to-2027-small-ball/ — If 2026 was the year of political and leadership turmoil, 2027 might be the year of small ball — a time to get back to t
 - 2026-12-22 · Power & Politics (CBC) · 39 min · What are Carney, Poilievre and Lewis reflecting on for the new year? · https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_CBCPOWERANDPOLITICS_P/media/cbcpowerandpolitics/cbcpowerandpolitics-Kdr589Lz-20261222.mp3 — The spotlight was on leadership this year, as Prime Minister Mark Carney strengthened his majority, Conservative Leader 
 - 2026-12-20 · The Climate Question (BBC) · 26 min · Why are plants and animals moving up mountains? · http://www.bbc.co.uk/programmes/w3ct99jm — Trees can't walk. So how are they moving up mountains to escape rising temperatures? And could a giant underground vault
-- 2026-12-18 · Smart Firefighting · 40 min · Why the Fire Service Needs a Seat at the Table with Ryan Falkenstein-Smith and Michelle Royal | Episode 339 · https://SmartFirefighting.podbean.com/e/why-the-fire-service-needs-a-seat-at-the-table-with-ryan-falkenstein-smith-and-michelle-royal-episode-339/ — The NIST Super Intelligence in the Fire Service Workshop takes place January 26 and 27, 2027, in Gaithersburg, Maryland,

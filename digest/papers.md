@@ -1,4 +1,4 @@
-# New papers · generated 2027-01-01 15:53 UTC
+# New papers · generated 2027-01-01 17:45 UTC
 Research first seen in the last ~30 hours (journal feeds, Crossref, OpenAlex, arXiv, Semantic Scholar), most on-topic first. Each line: date · venue · title · link · open-access link if any — start of abstract.
 
 - 2027-01-01 · Progress in Disaster Science · Multi-hazard risk assessment of Sindhupalchok district using machine learning and deep learning · https://doi.org/10.1016/j.pdisas.2026.100836 · OA: https://www.sciencedirect.com/science/article/pii/S2590061726003224/pdf — Sindhupalchok district has experienced a significant number of disasters over the past decade, with landslides, floods, and wildfires being most frequent. Effec
